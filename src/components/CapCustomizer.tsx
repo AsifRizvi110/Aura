@@ -322,11 +322,34 @@ export const CapCustomizer: React.FC = () => {
     // a failed renderer take down the rest of the homepage.
     let renderer: THREE.WebGLRenderer | CanvasCapRenderer;
     try {
-      renderer = rendererMode === "software" ? new CanvasCapRenderer() : new THREE.WebGLRenderer({
-        antialias: true,
-        alpha: true,
-        preserveDrawingBuffer: true,
-      });
+      if (rendererMode === "software") {
+        renderer = new CanvasCapRenderer();
+      } else {
+        // Probe the actual WebGL2 context before constructing Three.js. On
+        // unsupported devices use the existing software viewer without a
+        // failed WebGLRenderer initialization.
+        const canvas = document.createElement("canvas");
+        const attributes: WebGLContextAttributes = {
+          alpha: true,
+          antialias: true,
+          depth: true,
+          stencil: false,
+          premultipliedAlpha: true,
+          preserveDrawingBuffer: true,
+          powerPreference: "default",
+          failIfMajorPerformanceCaveat: false,
+        };
+        const context = canvas.getContext("webgl2", attributes);
+        if (!context) {
+          setRendererMode("software");
+          return;
+        }
+        renderer = new THREE.WebGLRenderer({
+          canvas,
+          context,
+          ...attributes,
+        });
+      }
     } catch {
       setRendererMode(rendererMode === "software" ? "unavailable" : "software");
       return;
