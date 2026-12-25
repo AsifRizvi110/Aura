@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
+import { CanvasCapRenderer } from "../lib/CanvasCapRenderer.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { DecalGeometry } from "three/examples/jsm/geometries/DecalGeometry.js";
@@ -33,7 +34,7 @@ export const CapCustomizer: React.FC = () => {
 
   const sceneRef = useRef<THREE.Scene | null>(null);
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
-  const rendererRef = useRef<THREE.WebGLRenderer | null>(null);
+  const rendererRef = useRef<THREE.WebGLRenderer | CanvasCapRenderer | null>(null);
   const controlsRef = useRef<OrbitControls | null>(null);
 
   const modelRef = useRef<THREE.Group | null>(null);
@@ -43,7 +44,7 @@ export const CapCustomizer: React.FC = () => {
 
   const [capColor, setCapColor] = useState("#151719");
   const [loading, setLoading] = useState(true);
-  const [webglUnavailable, setWebglUnavailable] = useState(false);
+  const [rendererMode, setRendererMode] = useState<"auto" | "software" | "unavailable">("auto");
   const [fileName, setFileName] = useState("");
   const [logoPreview, setLogoPreview] = useState("");
   const [view, setView] = useState<ViewType>("front");
@@ -303,7 +304,8 @@ export const CapCustomizer: React.FC = () => {
   // =========================================================
   useEffect(() => {
     const currentMount = mountRef.current;
-    if (!currentMount || webglUnavailable) return;
+    if (!currentMount || rendererMode === "unavailable") return;
+    setLoading(true);
 
     const width = currentMount.clientWidth || 800;
     const height = currentMount.clientHeight || 600;
@@ -318,15 +320,15 @@ export const CapCustomizer: React.FC = () => {
 
     // WebGL may be disabled or unavailable on a visitor's device. Never let
     // a failed renderer take down the rest of the homepage.
-    let renderer: THREE.WebGLRenderer;
+    let renderer: THREE.WebGLRenderer | CanvasCapRenderer;
     try {
-      renderer = new THREE.WebGLRenderer({
+      renderer = rendererMode === "software" ? new CanvasCapRenderer() : new THREE.WebGLRenderer({
         antialias: true,
         alpha: true,
         preserveDrawingBuffer: true,
       });
     } catch {
-      setWebglUnavailable(true);
+      setRendererMode(rendererMode === "software" ? "unavailable" : "software");
       return;
     }
 
@@ -476,7 +478,7 @@ export const CapCustomizer: React.FC = () => {
     let animId = 0;
     const handleContextLost = () => {
       cancelAnimationFrame(animId);
-      setWebglUnavailable(true);
+      setRendererMode(rendererMode === "software" ? "unavailable" : "software");
     };
     renderer.domElement.addEventListener("webglcontextlost", handleContextLost);
     const animate = () => {
@@ -486,7 +488,7 @@ export const CapCustomizer: React.FC = () => {
         renderer.render(scene, camera);
         animId = requestAnimationFrame(animate);
       } catch {
-        setWebglUnavailable(true);
+        setRendererMode(rendererMode === "software" ? "unavailable" : "software");
       }
     };
     animate();
@@ -509,7 +511,7 @@ export const CapCustomizer: React.FC = () => {
       frontCapMeshRef.current = null;
       if (currentMount) currentMount.innerHTML = "";
     };
-  }, [webglUnavailable]);
+  }, [rendererMode]);
 
   const isCustomColor = !COLORS.some(
     (c) => c.toLowerCase() === capColor.toLowerCase()
@@ -523,7 +525,7 @@ export const CapCustomizer: React.FC = () => {
     { id: "top" as ViewType, label: "Top" },
   ];
 
-  if (webglUnavailable) {
+  if (rendererMode === "unavailable") {
     return (
       <section className="w-full bg-transparent flex flex-col items-center pt-4 pb-12 px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto mb-6">
@@ -754,7 +756,7 @@ export const CapCustomizer: React.FC = () => {
               <Box size={16} className="text-[#D4AF37] sm:w-[18px] sm:h-[18px]" />
               <div>
                 <p className="text-[8px] sm:text-[9px] uppercase text-neutral-400">Interactive</p>
-                <p className="text-[11px] sm:text-xs font-bold">360° Studio</p>
+                <p className="text-[11px] sm:text-xs font-bold">{rendererMode === "software" ? "360° Studio · Software" : "360° Studio"}</p>
               </div>
             </div>
           </div>
