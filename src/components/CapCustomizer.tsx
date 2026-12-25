@@ -43,6 +43,7 @@ export const CapCustomizer: React.FC = () => {
 
   const [capColor, setCapColor] = useState("#151719");
   const [loading, setLoading] = useState(true);
+  const [webglUnavailable, setWebglUnavailable] = useState(false);
   const [fileName, setFileName] = useState("");
   const [logoPreview, setLogoPreview] = useState("");
   const [view, setView] = useState<ViewType>("front");
@@ -302,7 +303,7 @@ export const CapCustomizer: React.FC = () => {
   // =========================================================
   useEffect(() => {
     const currentMount = mountRef.current;
-    if (!currentMount) return;
+    if (!currentMount || webglUnavailable) return;
 
     const width = currentMount.clientWidth || 800;
     const height = currentMount.clientHeight || 600;
@@ -315,11 +316,21 @@ export const CapCustomizer: React.FC = () => {
     camera.lookAt(0, 0, 0);
     cameraRef.current = camera;
 
-    const renderer = new THREE.WebGLRenderer({
-      antialias: true,
-      alpha: true,
-      preserveDrawingBuffer: true,
-    });
+    // WebGL may be disabled or unavailable on a visitor's device. Never let
+    // a failed renderer take down the rest of the homepage.
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({
+        antialias: true,
+        alpha: true,
+        preserveDrawingBuffer: true,
+      });
+    } catch {
+      setWebglUnavailable(true);
+      return;
+    }
+
+    let active = true;
 
     renderer.setSize(width, height);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -356,6 +367,7 @@ export const CapCustomizer: React.FC = () => {
     loader.load(
       "/cap.glb",
       (gltf) => {
+        if (!active) return;
         const model = gltf.scene;
 
         model.position.set(0, 0, 0);
@@ -426,6 +438,7 @@ export const CapCustomizer: React.FC = () => {
       },
       undefined,
       () => {
+        if (!active) return;
         const fallbackGroup = new THREE.Group();
         const dome = new THREE.Mesh(
           new THREE.SphereGeometry(0.9, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.5),
@@ -461,23 +474,42 @@ export const CapCustomizer: React.FC = () => {
     };
 
     let animId = 0;
+    const handleContextLost = () => {
+      cancelAnimationFrame(animId);
+      setWebglUnavailable(true);
+    };
+    renderer.domElement.addEventListener("webglcontextlost", handleContextLost);
     const animate = () => {
-      animId = requestAnimationFrame(animate);
-      controls.update();
-      renderer.render(scene, camera);
+      if (!active) return;
+      try {
+        controls.update();
+        renderer.render(scene, camera);
+        animId = requestAnimationFrame(animate);
+      } catch {
+        setWebglUnavailable(true);
+      }
     };
     animate();
 
     window.addEventListener("resize", handleResize);
 
     return () => {
+      active = false;
       cancelAnimationFrame(animId);
       window.removeEventListener("resize", handleResize);
+      renderer.domElement.removeEventListener("webglcontextlost", handleContextLost);
       removeOldLogo();
+      controls.dispose();
       renderer.dispose();
+      rendererRef.current = null;
+      controlsRef.current = null;
+      cameraRef.current = null;
+      sceneRef.current = null;
+      modelRef.current = null;
+      frontCapMeshRef.current = null;
       if (currentMount) currentMount.innerHTML = "";
     };
-  }, []);
+  }, [webglUnavailable]);
 
   const isCustomColor = !COLORS.some(
     (c) => c.toLowerCase() === capColor.toLowerCase()
@@ -490,6 +522,30 @@ export const CapCustomizer: React.FC = () => {
     { id: "back" as ViewType, label: "Back" },
     { id: "top" as ViewType, label: "Top" },
   ];
+
+  if (webglUnavailable) {
+    return (
+      <section className="w-full bg-transparent flex flex-col items-center pt-4 pb-12 px-4 md:px-6">
+        <div className="text-center max-w-3xl mx-auto mb-6">
+          <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight uppercase">
+            Design Your Signature <span className="text-[#D4AF37]">Cap in 3D</span>
+          </h1>
+        </div>
+        <div className="w-full max-w-3xl rounded-3xl bg-[#141618]/70 border border-white/10 p-6 sm:p-10 text-center shadow-2xl">
+          <img
+            src="/images/Embroidered%20Washed%20Dad%20Cap.jpg"
+            alt="Example of a custom embroidered cap"
+            loading="lazy"
+            className="w-full max-w-sm mx-auto rounded-2xl object-contain mb-6"
+          />
+          <h2 className="text-white text-xl font-bold">3D preview unavailable on this device</h2>
+          <p className="text-neutral-400 mt-2 text-sm">
+            Your browser could not start the 3D viewer. You can still explore our products and request a custom cap quote.
+          </p>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className="w-full min-h-screen bg-transparent flex flex-col items-center justify-center pt-4 pb-12 px-4 md:px-6">
