@@ -1,6 +1,7 @@
+import {useCopy} from '../i18n/locale'
+import { SoftwareRenderer } from '../lib/SoftwareRenderer';
 import React, { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
-import { CanvasCapRenderer } from "../lib/CanvasCapRenderer.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { DecalGeometry } from "three/examples/jsm/geometries/DecalGeometry.js";
@@ -29,12 +30,13 @@ const COLORS = [
 
 type ViewType = "front" | "threeQuarter" | "side" | "back" | "top";
 
-export const CapCustomizer: React.FC = () => {
+export const CapCustomizer: React.FC<{quote:(product:string, details:string)=>void}> = ({quote}) => {
+  const copy=useCopy()
   const mountRef = useRef<HTMLDivElement | null>(null);
 
   const sceneRef = useRef<THREE.Scene | null>(null);
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
-  const rendererRef = useRef<THREE.WebGLRenderer | CanvasCapRenderer | null>(null);
+  const rendererRef = useRef<THREE.WebGLRenderer | SoftwareRenderer | null>(null);
   const controlsRef = useRef<OrbitControls | null>(null);
 
   const modelRef = useRef<THREE.Group | null>(null);
@@ -44,7 +46,6 @@ export const CapCustomizer: React.FC = () => {
 
   const [capColor, setCapColor] = useState("#151719");
   const [loading, setLoading] = useState(true);
-  const [rendererMode, setRendererMode] = useState<"auto" | "software" | "unavailable">("auto");
   const [fileName, setFileName] = useState("");
   const [logoPreview, setLogoPreview] = useState("");
   const [view, setView] = useState<ViewType>("front");
@@ -304,8 +305,7 @@ export const CapCustomizer: React.FC = () => {
   // =========================================================
   useEffect(() => {
     const currentMount = mountRef.current;
-    if (!currentMount || rendererMode === "unavailable") return;
-    setLoading(true);
+    if (!currentMount) return;
 
     const width = currentMount.clientWidth || 800;
     const height = currentMount.clientHeight || 600;
@@ -314,55 +314,22 @@ export const CapCustomizer: React.FC = () => {
     sceneRef.current = scene;
 
     const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 100);
+    camera.zoom = Math.min(1,camera.aspect);camera.updateProjectionMatrix();
     camera.position.set(0, 0.15, 3.2);
     camera.lookAt(0, 0, 0);
     cameraRef.current = camera;
 
-    // WebGL may be disabled or unavailable on a visitor's device. Never let
-    // a failed renderer take down the rest of the homepage.
-    let renderer: THREE.WebGLRenderer | CanvasCapRenderer;
-    try {
-      if (rendererMode === "software") {
-        renderer = new CanvasCapRenderer();
-      } else {
-        // Probe the actual WebGL2 context before constructing Three.js. On
-        // unsupported devices use the existing software viewer without a
-        // failed WebGLRenderer initialization.
-        const canvas = document.createElement("canvas");
-        const attributes: WebGLContextAttributes = {
-          alpha: true,
-          antialias: true,
-          depth: true,
-          stencil: false,
-          premultipliedAlpha: true,
-          preserveDrawingBuffer: true,
-          powerPreference: "default",
-          failIfMajorPerformanceCaveat: false,
-        };
-        const context = canvas.getContext("webgl2", attributes);
-        if (!context) {
-          setRendererMode("software");
-          return;
-        }
-        renderer = new THREE.WebGLRenderer({
-          canvas,
-          context,
-          ...attributes,
-        });
-      }
-    } catch {
-      setRendererMode(rendererMode === "software" ? "unavailable" : "software");
-      return;
-    }
-
-    let active = true;
-
-    renderer.setSize(width, height);
+    const canvas=document.createElement('canvas')
+    const context=canvas.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true})
+    const renderer = context ? new THREE.WebGLRenderer({canvas,context,alpha:true,antialias:true,preserveDrawingBuffer:true}) : new SoftwareRenderer()
+    renderer.setSize(width,height)
+    if(renderer instanceof THREE.WebGLRenderer){
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     renderer.setClearColor(0x000000, 0);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.2;
+    }
     rendererRef.current = renderer;
 
     currentMount.replaceChildren(renderer.domElement);
@@ -388,11 +355,12 @@ export const CapCustomizer: React.FC = () => {
     backLight.position.set(0, 3, -5);
     scene.add(backLight);
 
+    let disposed=false;
     const loader = new GLTFLoader();
     loader.load(
       "/cap.glb",
       (gltf) => {
-        if (!active) return;
+        if(disposed)return;
         const model = gltf.scene;
 
         model.position.set(0, 0, 0);
@@ -463,7 +431,7 @@ export const CapCustomizer: React.FC = () => {
       },
       undefined,
       () => {
-        if (!active) return;
+        if(disposed)return;
         const fallbackGroup = new THREE.Group();
         const dome = new THREE.Mesh(
           new THREE.SphereGeometry(0.9, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.5),
@@ -494,47 +462,33 @@ export const CapCustomizer: React.FC = () => {
       if (w === 0 || h === 0) return;
 
       camera.aspect = w / h;
+      camera.zoom = Math.min(1,camera.aspect);
       camera.updateProjectionMatrix();
       renderer.setSize(w, h);
     };
 
     let animId = 0;
-    const handleContextLost = () => {
-      cancelAnimationFrame(animId);
-      setRendererMode(rendererMode === "software" ? "unavailable" : "software");
-    };
-    renderer.domElement.addEventListener("webglcontextlost", handleContextLost);
     const animate = () => {
-      if (!active) return;
-      try {
-        controls.update();
-        renderer.render(scene, camera);
-        animId = requestAnimationFrame(animate);
-      } catch {
-        setRendererMode(rendererMode === "software" ? "unavailable" : "software");
-      }
+      animId = requestAnimationFrame(animate);
+      if(!currentMount.clientWidth)return;
+      controls.update();
+      renderer.render(scene, camera);
     };
     animate();
 
-    window.addEventListener("resize", handleResize);
+    const observer=new ResizeObserver(handleResize);observer.observe(currentMount);
 
     return () => {
-      active = false;
+      disposed=true;
       cancelAnimationFrame(animId);
-      window.removeEventListener("resize", handleResize);
-      renderer.domElement.removeEventListener("webglcontextlost", handleContextLost);
+      scene.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();o.material.dispose()}});
+      observer.disconnect();
       removeOldLogo();
       controls.dispose();
       renderer.dispose();
-      rendererRef.current = null;
-      controlsRef.current = null;
-      cameraRef.current = null;
-      sceneRef.current = null;
-      modelRef.current = null;
-      frontCapMeshRef.current = null;
       if (currentMount) currentMount.innerHTML = "";
     };
-  }, [rendererMode]);
+  }, []);
 
   const isCustomColor = !COLORS.some(
     (c) => c.toLowerCase() === capColor.toLowerCase()
@@ -547,30 +501,6 @@ export const CapCustomizer: React.FC = () => {
     { id: "back" as ViewType, label: "Back" },
     { id: "top" as ViewType, label: "Top" },
   ];
-
-  if (rendererMode === "unavailable") {
-    return (
-      <section className="w-full bg-transparent flex flex-col items-center pt-4 pb-12 px-4 md:px-6">
-        <div className="text-center max-w-3xl mx-auto mb-6">
-          <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight uppercase">
-            Design Your Signature <span className="text-[#D4AF37]">Cap in 3D</span>
-          </h1>
-        </div>
-        <div className="w-full max-w-3xl rounded-3xl bg-[#141618]/70 border border-white/10 p-6 sm:p-10 text-center shadow-2xl">
-          <img
-            src="/images/Embroidered%20Washed%20Dad%20Cap.jpg"
-            alt="Example of a custom embroidered cap"
-            loading="lazy"
-            className="w-full max-w-sm mx-auto rounded-2xl object-contain mb-6"
-          />
-          <h2 className="text-white text-xl font-bold">3D preview unavailable on this device</h2>
-          <p className="text-neutral-400 mt-2 text-sm">
-            Your browser could not start the 3D viewer. You can still explore our products and request a custom cap quote.
-          </p>
-        </div>
-      </section>
-    );
-  }
 
   return (
     <section className="w-full min-h-screen bg-transparent flex flex-col items-center justify-center pt-4 pb-12 px-4 md:px-6">
@@ -770,6 +700,10 @@ export const CapCustomizer: React.FC = () => {
             <Download size={18} />
             DOWNLOAD 3D RENDER
           </button>
+          <button type="button" className="w-full rounded-xl bg-[#d4af37] py-4 text-black font-bold text-xs uppercase tracking-wider hover:bg-[#e9ca75]"
+            onClick={()=>quote("Baseball Caps", copy("3D cap design")+" · "+copy("Color")+": " + capColor + (fileName ? " · "+copy("Front logo")+": " + fileName : ""))}>
+            Request a cap quote
+          </button>
         </aside>
 
         {/* 360 VIEWER */}
@@ -779,7 +713,7 @@ export const CapCustomizer: React.FC = () => {
               <Box size={16} className="text-[#D4AF37] sm:w-[18px] sm:h-[18px]" />
               <div>
                 <p className="text-[8px] sm:text-[9px] uppercase text-neutral-400">Interactive</p>
-                <p className="text-[11px] sm:text-xs font-bold">{rendererMode === "software" ? "360° Studio · Software" : "360° Studio"}</p>
+                <p className="text-[11px] sm:text-xs font-bold">360° Studio</p>
               </div>
             </div>
           </div>

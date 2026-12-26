@@ -1,0 +1,2598 @@
+{
+ "/": {
+  "title": "Custom Caps & Private Label Leather Goods | Aura Global Industries",
+  "meta": {
+   "description": "Karachi manufacturer for US, Canadian and European brands. Order custom embroidered caps from 500 pieces or leather goods from 100. Ask for a sample.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Custom Caps & Private Label Leather Goods | Aura Global Industries",
+   "og:description": "Karachi manufacturer for US, Canadian and European brands. Order custom embroidered caps from 500 pieces or leather goods from 100. Ask for a sample.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Custom Caps & Private Label Leather Goods",
+   "og:url": "https://auraglobalindustries.com/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Custom Caps & Private Label Leather Goods | Aura Global Industries",
+   "twitter:description": "Karachi manufacturer for US, Canadian and European brands. Order custom embroidered caps from 500 pieces or leather goods from 100. Ask for a sample.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "WebPage",
+    "@id": "https://auraglobalindustries.com/#page",
+    "url": "https://auraglobalindustries.com/",
+    "name": "Custom Caps & Private Label Leather Goods",
+    "description": "Karachi manufacturer for US, Canadian and European brands. Order custom embroidered caps from 500 pieces or leather goods from 100. Ask for a sample.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   }
+  ]
+ },
+ "/products/": {
+  "title": "Custom Cap Manufacturer for Bulk Orders | Aura Global Industries",
+  "meta": {
+   "description": "Compare baseball, snapback, trucker and dad caps for private labels. Choose embroidery, fabric and closures for wholesale orders from 500 pieces.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Custom Cap Manufacturer for Bulk Orders | Aura Global Industries",
+   "og:description": "Compare baseball, snapback, trucker and dad caps for private labels. Choose embroidery, fabric and closures for wholesale orders from 500 pieces.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Custom Cap Manufacturer for Bulk Orders",
+   "og:url": "https://auraglobalindustries.com/products/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Custom Cap Manufacturer for Bulk Orders | Aura Global Industries",
+   "twitter:description": "Compare baseball, snapback, trucker and dad caps for private labels. Choose embroidery, fabric and closures for wholesale orders from 500 pieces.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "CollectionPage",
+    "@id": "https://auraglobalindustries.com/products/#page",
+    "url": "https://auraglobalindustries.com/products/",
+    "name": "Custom Cap Manufacturer for Bulk Orders",
+    "description": "Compare baseball, snapback, trucker and dad caps for private labels. Choose embroidery, fabric and closures for wholesale orders from 500 pieces.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Custom Cap Manufacturer for Bulk Orders",
+      "item": "https://auraglobalindustries.com/products/"
+     }
+    ]
+   },
+   {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Premium Cotton Baseball Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Classic 6-Panel Structured Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Premium Streetwear Snapback"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Custom Breathable Trucker Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Embroidered Washed Dad Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Sports Performance Quick-Dry Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Premium 5-Panel Camper Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Custom Logo Corduroy Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Flat Brim Snapback Pro"
+     },
+     {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Athletic Full Mesh Running Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Multi-Position Embroidered Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "All-Over Sublimation & Silicone Printed Cap"
+     }
+    ]
+   }
+  ]
+ },
+ "/leather/": {
+  "title": "Private Label Leather Goods Manufacturer | Aura Global Industries",
+  "meta": {
+   "description": "Source custom leather jackets, travel bags, wallets and gifts. Explore 35 designs, request material samples and quote orders from 100 pieces.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Private Label Leather Goods Manufacturer | Aura Global Industries",
+   "og:description": "Source custom leather jackets, travel bags, wallets and gifts. Explore 35 designs, request material samples and quote orders from 100 pieces.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-leather.webp",
+   "og:image:alt": "Private Label Leather Goods Manufacturer",
+   "og:url": "https://auraglobalindustries.com/leather/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Private Label Leather Goods Manufacturer | Aura Global Industries",
+   "twitter:description": "Source custom leather jackets, travel bags, wallets and gifts. Explore 35 designs, request material samples and quote orders from 100 pieces.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-leather.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "CollectionPage",
+    "@id": "https://auraglobalindustries.com/leather/#page",
+    "url": "https://auraglobalindustries.com/leather/",
+    "name": "Private Label Leather Goods Manufacturer",
+    "description": "Source custom leather jackets, travel bags, wallets and gifts. Explore 35 designs, request material samples and quote orders from 100 pieces.",
+    "image": "https://auraglobalindustries.com/images/aura-leather.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Private Label Leather Goods Manufacturer",
+      "item": "https://auraglobalindustries.com/leather/"
+     }
+    ]
+   },
+   {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Men’s Biker Jacket"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Café Racer Jacket"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shearling Collar Bomber"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Women’s Moto Jacket"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Suede Trucker Jacket"
+     },
+     {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Women’s Belted Trench"
+     },
+     {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Leather Waistcoat"
+     },
+     {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Tailored Leather Blazer"
+     },
+     {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Straight-Leg Trousers"
+     },
+     {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Weekend Duffle Bag"
+     },
+     {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Office Laptop Briefcase"
+     },
+     {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "City Backpack"
+     },
+     {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Women’s Top Handle Bag"
+     },
+     {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Messenger Satchel"
+     },
+     {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Everyday Tote"
+     },
+     {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Saddle Crossbody Bag"
+     },
+     {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Cabin Trolley Case"
+     },
+     {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Travel Wash Bag"
+     },
+     {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Men’s Bifold Wallet"
+     },
+     {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Women’s Zip Wallet"
+     },
+     {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Slim Card Holder"
+     },
+     {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Passport Holder"
+     },
+     {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Trifold Wallet"
+     },
+     {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Zip Coin Purse"
+     },
+     {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Money Clip Wallet"
+     },
+     {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "Chequebook Cover"
+     },
+     {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "Executive Gift Set"
+     },
+     {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Classic Dress Belt"
+     },
+     {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "Workshop Apron"
+     },
+     {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "Leather Journal Cover"
+     },
+     {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "Leather Baseball Cap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Western Leather Hat"
+     },
+     {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "Leather Watch Strap"
+     },
+     {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "Loop Key Fob"
+     },
+     {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "Leather Desk Mat"
+     }
+    ]
+   }
+  ]
+ },
+ "/tactical-headwear/": {
+  "title": "Custom Tactical Caps & Uniform Headwear | Aura Global Industries",
+  "meta": {
+   "description": "Explore patch caps, drill caps, boonie hats and uniform headwear. Compare closures, fabrics and badge placement for your organisation.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Custom Tactical Caps & Uniform Headwear | Aura Global Industries",
+   "og:description": "Explore patch caps, drill caps, boonie hats and uniform headwear. Compare closures, fabrics and badge placement for your organisation.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Custom Tactical Caps & Uniform Headwear",
+   "og:url": "https://auraglobalindustries.com/tactical-headwear/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Custom Tactical Caps & Uniform Headwear | Aura Global Industries",
+   "twitter:description": "Explore patch caps, drill caps, boonie hats and uniform headwear. Compare closures, fabrics and badge placement for your organisation.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "WebPage",
+    "@id": "https://auraglobalindustries.com/tactical-headwear/#page",
+    "url": "https://auraglobalindustries.com/tactical-headwear/",
+    "name": "Custom Tactical Caps & Uniform Headwear",
+    "description": "Explore patch caps, drill caps, boonie hats and uniform headwear. Compare closures, fabrics and badge placement for your organisation.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Custom Tactical Caps & Uniform Headwear",
+      "item": "https://auraglobalindustries.com/tactical-headwear/"
+     }
+    ]
+   }
+  ]
+ },
+ "/manufacturing/": {
+  "title": "Cap & Leather Manufacturing in Karachi | Aura Global Industries",
+  "meta": {
+   "description": "See how Aura plans samples, cuts panels, adds branding and inspects custom headwear and leather goods before packing for export.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Cap & Leather Manufacturing in Karachi | Aura Global Industries",
+   "og:description": "See how Aura plans samples, cuts panels, adds branding and inspects custom headwear and leather goods before packing for export.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Cap & Leather Manufacturing in Karachi",
+   "og:url": "https://auraglobalindustries.com/manufacturing/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Cap & Leather Manufacturing in Karachi | Aura Global Industries",
+   "twitter:description": "See how Aura plans samples, cuts panels, adds branding and inspects custom headwear and leather goods before packing for export.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "WebPage",
+    "@id": "https://auraglobalindustries.com/manufacturing/#page",
+    "url": "https://auraglobalindustries.com/manufacturing/",
+    "name": "Cap & Leather Manufacturing in Karachi",
+    "description": "See how Aura plans samples, cuts panels, adds branding and inspects custom headwear and leather goods before packing for export.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Manufacturing in Karachi",
+      "item": "https://auraglobalindustries.com/manufacturing/"
+     }
+    ]
+   }
+  ]
+ },
+ "/about/": {
+  "title": "About Our Karachi Cap & Leather Factory | Aura Global Industries",
+  "meta": {
+   "description": "Meet Aura Global Industries in Nazimabad, Karachi. Learn about our cap production, leather development, sampling and quality checks for bulk buyers.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "About Our Karachi Cap & Leather Factory | Aura Global Industries",
+   "og:description": "Meet Aura Global Industries in Nazimabad, Karachi. Learn about our cap production, leather development, sampling and quality checks for bulk buyers.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-leather.webp",
+   "og:image:alt": "About Our Karachi Cap & Leather Factory",
+   "og:url": "https://auraglobalindustries.com/about/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "About Our Karachi Cap & Leather Factory | Aura Global Industries",
+   "twitter:description": "Meet Aura Global Industries in Nazimabad, Karachi. Learn about our cap production, leather development, sampling and quality checks for bulk buyers.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-leather.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "AboutPage",
+    "@id": "https://auraglobalindustries.com/about/#page",
+    "url": "https://auraglobalindustries.com/about/",
+    "name": "About Our Karachi Cap & Leather Factory",
+    "description": "Meet Aura Global Industries in Nazimabad, Karachi. Learn about our cap production, leather development, sampling and quality checks for bulk buyers.",
+    "image": "https://auraglobalindustries.com/images/aura-leather.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About Our Karachi Cap & Leather Factory",
+      "item": "https://auraglobalindustries.com/about/"
+     }
+    ]
+   }
+  ]
+ },
+ "/contact/": {
+  "title": "Request a Wholesale Quote or Sample | Aura Global Industries",
+  "meta": {
+   "description": "Contact Aura Global Industries in Karachi for custom caps or leather goods. Share your artwork, order quantity and destination for a quotation.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Request a Wholesale Quote or Sample | Aura Global Industries",
+   "og:description": "Contact Aura Global Industries in Karachi for custom caps or leather goods. Share your artwork, order quantity and destination for a quotation.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Request a Wholesale Quote or Sample",
+   "og:url": "https://auraglobalindustries.com/contact/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Request a Wholesale Quote or Sample | Aura Global Industries",
+   "twitter:description": "Contact Aura Global Industries in Karachi for custom caps or leather goods. Share your artwork, order quantity and destination for a quotation.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "ContactPage",
+    "@id": "https://auraglobalindustries.com/contact/#page",
+    "url": "https://auraglobalindustries.com/contact/",
+    "name": "Request a Wholesale Quote or Sample",
+    "description": "Contact Aura Global Industries in Karachi for custom caps or leather goods. Share your artwork, order quantity and destination for a quotation.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Request a Wholesale Quote or Sample",
+      "item": "https://auraglobalindustries.com/contact/"
+     }
+    ]
+   }
+  ]
+ },
+ "/sampling-ordering/": {
+  "title": "Custom Samples & Bulk Order Minimums | Aura Global Industries",
+  "meta": {
+   "description": "Plan a private label sample, review artwork and confirm production details. Bulk orders start at 500 caps or 100 leather pieces.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Custom Samples & Bulk Order Minimums | Aura Global Industries",
+   "og:description": "Plan a private label sample, review artwork and confirm production details. Bulk orders start at 500 caps or 100 leather pieces.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-leather.webp",
+   "og:image:alt": "Custom Samples & Bulk Order Minimums",
+   "og:url": "https://auraglobalindustries.com/sampling-ordering/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Custom Samples & Bulk Order Minimums | Aura Global Industries",
+   "twitter:description": "Plan a private label sample, review artwork and confirm production details. Bulk orders start at 500 caps or 100 leather pieces.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-leather.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "WebPage",
+    "@id": "https://auraglobalindustries.com/sampling-ordering/#page",
+    "url": "https://auraglobalindustries.com/sampling-ordering/",
+    "name": "Custom Samples & Bulk Order Minimums",
+    "description": "Plan a private label sample, review artwork and confirm production details. Bulk orders start at 500 caps or 100 leather pieces.",
+    "image": "https://auraglobalindustries.com/images/aura-leather.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Custom Samples & Bulk Order Minimums",
+      "item": "https://auraglobalindustries.com/sampling-ordering/"
+     }
+    ]
+   }
+  ]
+ },
+ "/shipping-export/": {
+  "title": "Shipping Caps & Leather Goods from Pakistan | Aura Global Industries",
+  "meta": {
+   "description": "Plan a shipment from Karachi to the USA, Canada or Europe. Compare freight quotes, packing details, delivery responsibilities and arrival schedules.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Shipping Caps & Leather Goods from Pakistan | Aura Global Industries",
+   "og:description": "Plan a shipment from Karachi to the USA, Canada or Europe. Compare freight quotes, packing details, delivery responsibilities and arrival schedules.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Shipping Caps & Leather Goods from Pakistan",
+   "og:url": "https://auraglobalindustries.com/shipping-export/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Shipping Caps & Leather Goods from Pakistan | Aura Global Industries",
+   "twitter:description": "Plan a shipment from Karachi to the USA, Canada or Europe. Compare freight quotes, packing details, delivery responsibilities and arrival schedules.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "WebPage",
+    "@id": "https://auraglobalindustries.com/shipping-export/#page",
+    "url": "https://auraglobalindustries.com/shipping-export/",
+    "name": "Shipping Caps & Leather Goods from Pakistan",
+    "description": "Plan a shipment from Karachi to the USA, Canada or Europe. Compare freight quotes, packing details, delivery responsibilities and arrival schedules.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shipping Caps & Leather Goods from Pakistan",
+      "item": "https://auraglobalindustries.com/shipping-export/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/": {
+  "title": "Cap & Leather Buying Guides | Aura Global Industries",
+  "meta": {
+   "description": "Compare cap fabrics, logo techniques, leather samples and wholesale quotes. Read sourcing guides for buyers in the USA, Canada and Europe.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Cap & Leather Buying Guides | Aura Global Industries",
+   "og:description": "Compare cap fabrics, logo techniques, leather samples and wholesale quotes. Read sourcing guides for buyers in the USA, Canada and Europe.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Cap & Leather Buying Guides",
+   "og:url": "https://auraglobalindustries.com/blog/",
+   "og:type": "website",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Cap & Leather Buying Guides | Aura Global Industries",
+   "twitter:description": "Compare cap fabrics, logo techniques, leather samples and wholesale quotes. Read sourcing guides for buyers in the USA, Canada and Europe.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "CollectionPage",
+    "@id": "https://auraglobalindustries.com/blog/#page",
+    "url": "https://auraglobalindustries.com/blog/",
+    "name": "Cap & Leather Buying Guides",
+    "description": "Compare cap fabrics, logo techniques, leather samples and wholesale quotes. Read sourcing guides for buyers in the USA, Canada and Europe.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     }
+    ]
+   },
+   {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Will Your Laptop Fit? Testing a Leather Bag Sample",
+      "url": "https://auraglobalindustries.com/blog/leather-bag-sample/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Snapback, Buckle or Strap? Choosing a Cap Closure",
+      "url": "https://auraglobalindustries.com/blog/cap-closure-guide/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Debossing or Foil for a Leather Wallet?",
+      "url": "https://auraglobalindustries.com/blog/leather-logo-sample/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Five or Six Panels for a Front Logo?",
+      "url": "https://auraglobalindustries.com/blog/five-six-panel-caps/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "How to Check the Fit of a Leather Jacket Sample",
+      "url": "https://auraglobalindustries.com/blog/leather-jacket-fit/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "How to Approve Cap Colours Across Different Materials",
+      "url": "https://auraglobalindustries.com/blog/cap-colour-approval/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Packing Bulk Caps Without Losing the Crown Shape",
+      "url": "https://auraglobalindustries.com/blog/bulk-cap-packing/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric",
+      "url": "https://auraglobalindustries.com/blog/choosing-cap-fabric/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Embroidery or Print? How to Decorate Your Cap Logo",
+      "url": "https://auraglobalindustries.com/blog/embroidery-vs-printing/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory",
+      "url": "https://auraglobalindustries.com/blog/from-sample-to-bulk/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "What Makes a Well-Made Cap? Five Things to Check Before You Order",
+      "url": "https://auraglobalindustries.com/blog/what-makes-a-well-made-cap/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Custom Caps for US Brands and Events",
+      "url": "https://auraglobalindustries.com/blog/custom-caps-usa/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Private Label Caps and Leather Goods for Canada",
+      "url": "https://auraglobalindustries.com/blog/private-label-canada/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Wholesale Leather Goods and Custom Caps for Europe",
+      "url": "https://auraglobalindustries.com/blog/wholesale-leather-europe/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "How to Compare Wholesale Cap Quotes",
+      "url": "https://auraglobalindustries.com/blog/compare-wholesale-cap-quotes/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "How to Write a Private Label Cap Order Brief",
+      "url": "https://auraglobalindustries.com/blog/private-label-cap-order-brief/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/leather-bag-sample/": {
+  "title": "Will Your Laptop Fit? Testing a Leather Bag Sample | Aura",
+  "meta": {
+   "description": "A buyer orders a bag for a 15-inch laptop. The laptop fits inside, yet its corners catch on the zip. Three checks can reveal the problem before production.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Will Your Laptop Fit? Testing a Leather Bag Sample | Aura",
+   "og:description": "A buyer orders a bag for a 15-inch laptop. The laptop fits inside, yet its corners catch on the zip. Three checks can reveal the problem before production.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/leather/11.webp",
+   "og:image:alt": "Will Your Laptop Fit? Testing a Leather Bag Sample",
+   "og:url": "https://auraglobalindustries.com/blog/leather-bag-sample/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Will Your Laptop Fit? Testing a Leather Bag Sample | Aura",
+   "twitter:description": "A buyer orders a bag for a 15-inch laptop. The laptop fits inside, yet its corners catch on the zip. Three checks can reveal the problem before production.",
+   "twitter:image": "https://auraglobalindustries.com/images/leather/11.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/leather-bag-sample/#page",
+    "url": "https://auraglobalindustries.com/blog/leather-bag-sample/",
+    "name": "Will Your Laptop Fit? Testing a Leather Bag Sample",
+    "description": "A buyer orders a bag for a 15-inch laptop. The laptop fits inside, yet its corners catch on the zip. Three checks can reveal the problem before production.",
+    "image": "https://auraglobalindustries.com/images/leather/11.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Will Your Laptop Fit? Testing a Leather Bag Sample",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/leather-bag-sample/",
+    "datePublished": "2026-12-26"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Will Your Laptop Fit? Testing a Leather Bag Sample",
+      "item": "https://auraglobalindustries.com/blog/leather-bag-sample/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/cap-closure-guide/": {
+  "title": "Snapback, Buckle or Strap? Choosing a Cap Closure | Aura",
+  "meta": {
+   "description": "The adjustment at the back affects fit, comfort and the space left for your logo. Start with the people who will wear the cap.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Snapback, Buckle or Strap? Choosing a Cap Closure | Aura",
+   "og:description": "The adjustment at the back affects fit, comfort and the space left for your logo. Start with the people who will wear the cap.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/Flat%20Brim%20Snapback%20Pro.jpg.webp",
+   "og:image:alt": "Snapback, Buckle or Strap? Choosing a Cap Closure",
+   "og:url": "https://auraglobalindustries.com/blog/cap-closure-guide/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Snapback, Buckle or Strap? Choosing a Cap Closure | Aura",
+   "twitter:description": "The adjustment at the back affects fit, comfort and the space left for your logo. Start with the people who will wear the cap.",
+   "twitter:image": "https://auraglobalindustries.com/images/Flat%20Brim%20Snapback%20Pro.jpg.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/cap-closure-guide/#page",
+    "url": "https://auraglobalindustries.com/blog/cap-closure-guide/",
+    "name": "Snapback, Buckle or Strap? Choosing a Cap Closure",
+    "description": "The adjustment at the back affects fit, comfort and the space left for your logo. Start with the people who will wear the cap.",
+    "image": "https://auraglobalindustries.com/images/Flat%20Brim%20Snapback%20Pro.jpg.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Snapback, Buckle or Strap? Choosing a Cap Closure",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/cap-closure-guide/",
+    "datePublished": "2026-12-26"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Snapback, Buckle or Strap? Choosing a Cap Closure",
+      "item": "https://auraglobalindustries.com/blog/cap-closure-guide/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/leather-logo-sample/": {
+  "title": "Debossing or Foil for a Leather Wallet? | Aura Global Industries",
+  "meta": {
+   "description": "A small mark can look crisp on a flat swatch and disappear once the wallet folds. Compare both finishes on the leather you plan to order.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Debossing or Foil for a Leather Wallet? | Aura Global Industries",
+   "og:description": "A small mark can look crisp on a flat swatch and disappear once the wallet folds. Compare both finishes on the leather you plan to order.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/leather/19.webp",
+   "og:image:alt": "Debossing or Foil for a Leather Wallet?",
+   "og:url": "https://auraglobalindustries.com/blog/leather-logo-sample/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Debossing or Foil for a Leather Wallet? | Aura Global Industries",
+   "twitter:description": "A small mark can look crisp on a flat swatch and disappear once the wallet folds. Compare both finishes on the leather you plan to order.",
+   "twitter:image": "https://auraglobalindustries.com/images/leather/19.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/leather-logo-sample/#page",
+    "url": "https://auraglobalindustries.com/blog/leather-logo-sample/",
+    "name": "Debossing or Foil for a Leather Wallet?",
+    "description": "A small mark can look crisp on a flat swatch and disappear once the wallet folds. Compare both finishes on the leather you plan to order.",
+    "image": "https://auraglobalindustries.com/images/leather/19.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Debossing or Foil for a Leather Wallet?",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/leather-logo-sample/",
+    "datePublished": "2026-12-26"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Debossing or Foil for a Leather Wallet?",
+      "item": "https://auraglobalindustries.com/blog/leather-logo-sample/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/five-six-panel-caps/": {
+  "title": "Five or Six Panels for a Front Logo? | Aura Global Industries",
+  "meta": {
+   "description": "A seam running through one small letter can change how a logo reads. Check the front of the actual cap before choosing a panel count.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Five or Six Panels for a Front Logo? | Aura Global Industries",
+   "og:description": "A seam running through one small letter can change how a logo reads. Check the front of the actual cap before choosing a panel count.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/Multi%20Position%20Embroidered%20Cap.jpg.webp",
+   "og:image:alt": "Five or Six Panels for a Front Logo?",
+   "og:url": "https://auraglobalindustries.com/blog/five-six-panel-caps/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Five or Six Panels for a Front Logo? | Aura Global Industries",
+   "twitter:description": "A seam running through one small letter can change how a logo reads. Check the front of the actual cap before choosing a panel count.",
+   "twitter:image": "https://auraglobalindustries.com/images/Multi%20Position%20Embroidered%20Cap.jpg.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/five-six-panel-caps/#page",
+    "url": "https://auraglobalindustries.com/blog/five-six-panel-caps/",
+    "name": "Five or Six Panels for a Front Logo?",
+    "description": "A seam running through one small letter can change how a logo reads. Check the front of the actual cap before choosing a panel count.",
+    "image": "https://auraglobalindustries.com/images/Multi%20Position%20Embroidered%20Cap.jpg.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Five or Six Panels for a Front Logo?",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/five-six-panel-caps/",
+    "datePublished": "2026-12-26"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Five or Six Panels for a Front Logo?",
+      "item": "https://auraglobalindustries.com/blog/five-six-panel-caps/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/leather-jacket-fit/": {
+  "title": "How to Check the Fit of a Leather Jacket Sample | Aura Global Industries",
+  "meta": {
+   "description": "Two jackets can have the same chest measurement and feel different when you reach forward. A familiar jacket gives your supplier a useful starting point.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "How to Check the Fit of a Leather Jacket Sample | Aura Global Industries",
+   "og:description": "Two jackets can have the same chest measurement and feel different when you reach forward. A familiar jacket gives your supplier a useful starting point.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/leather/2.webp",
+   "og:image:alt": "How to Check the Fit of a Leather Jacket Sample",
+   "og:url": "https://auraglobalindustries.com/blog/leather-jacket-fit/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "How to Check the Fit of a Leather Jacket Sample | Aura Global Industries",
+   "twitter:description": "Two jackets can have the same chest measurement and feel different when you reach forward. A familiar jacket gives your supplier a useful starting point.",
+   "twitter:image": "https://auraglobalindustries.com/images/leather/2.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/leather-jacket-fit/#page",
+    "url": "https://auraglobalindustries.com/blog/leather-jacket-fit/",
+    "name": "How to Check the Fit of a Leather Jacket Sample",
+    "description": "Two jackets can have the same chest measurement and feel different when you reach forward. A familiar jacket gives your supplier a useful starting point.",
+    "image": "https://auraglobalindustries.com/images/leather/2.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "How to Check the Fit of a Leather Jacket Sample",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/leather-jacket-fit/",
+    "datePublished": "2026-12-26"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Check the Fit of a Leather Jacket Sample",
+      "item": "https://auraglobalindustries.com/blog/leather-jacket-fit/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/cap-colour-approval/": {
+  "title": "How to Approve Cap Colours Across Different Materials | Aura",
+  "meta": {
+   "description": "One navy colour reference can produce different results on cotton, mesh and embroidery thread. Review the materials together before approving a colourway.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "How to Approve Cap Colours Across Different Materials | Aura",
+   "og:description": "One navy colour reference can produce different results on cotton, mesh and embroidery thread. Review the materials together before approving a colourway.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "How to Approve Cap Colours Across Different Materials",
+   "og:url": "https://auraglobalindustries.com/blog/cap-colour-approval/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "How to Approve Cap Colours Across Different Materials | Aura",
+   "twitter:description": "One navy colour reference can produce different results on cotton, mesh and embroidery thread. Review the materials together before approving a colourway.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/cap-colour-approval/#page",
+    "url": "https://auraglobalindustries.com/blog/cap-colour-approval/",
+    "name": "How to Approve Cap Colours Across Different Materials",
+    "description": "One navy colour reference can produce different results on cotton, mesh and embroidery thread. Review the materials together before approving a colourway.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "How to Approve Cap Colours Across Different Materials",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/cap-colour-approval/",
+    "datePublished": "2026-12-26"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Approve Cap Colours Across Different Materials",
+      "item": "https://auraglobalindustries.com/blog/cap-colour-approval/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/bulk-cap-packing/": {
+  "title": "Packing Bulk Caps Without Losing the Crown Shape | Aura Global Industries",
+  "meta": {
+   "description": "A cap can leave the sewing floor in good shape and arrive with a bent brim. One trial carton can show where the packing plan needs work.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Packing Bulk Caps Without Losing the Crown Shape | Aura Global Industries",
+   "og:description": "A cap can leave the sewing floor in good shape and arrive with a bent brim. One trial carton can show where the packing plan needs work.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/09%20Packaging.png.webp",
+   "og:image:alt": "Packing Bulk Caps Without Losing the Crown Shape",
+   "og:url": "https://auraglobalindustries.com/blog/bulk-cap-packing/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Packing Bulk Caps Without Losing the Crown Shape | Aura Global Industries",
+   "twitter:description": "A cap can leave the sewing floor in good shape and arrive with a bent brim. One trial carton can show where the packing plan needs work.",
+   "twitter:image": "https://auraglobalindustries.com/images/09%20Packaging.png.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/bulk-cap-packing/#page",
+    "url": "https://auraglobalindustries.com/blog/bulk-cap-packing/",
+    "name": "Packing Bulk Caps Without Losing the Crown Shape",
+    "description": "A cap can leave the sewing floor in good shape and arrive with a bent brim. One trial carton can show where the packing plan needs work.",
+    "image": "https://auraglobalindustries.com/images/09%20Packaging.png.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Packing Bulk Caps Without Losing the Crown Shape",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/bulk-cap-packing/",
+    "datePublished": "2026-12-26"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Packing Bulk Caps Without Losing the Crown Shape",
+      "item": "https://auraglobalindustries.com/blog/bulk-cap-packing/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/choosing-cap-fabric/": {
+  "title": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric | Aura",
+  "meta": {
+   "description": "The fabric decides how a cap looks, feels and lasts. Here is a simple way to match the material to the season and the customer.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric | Aura",
+   "og:description": "The fabric decides how a cap looks, feels and lasts. Here is a simple way to match the material to the season and the customer.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric",
+   "og:url": "https://auraglobalindustries.com/blog/choosing-cap-fabric/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric | Aura",
+   "twitter:description": "The fabric decides how a cap looks, feels and lasts. Here is a simple way to match the material to the season and the customer.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/choosing-cap-fabric/#page",
+    "url": "https://auraglobalindustries.com/blog/choosing-cap-fabric/",
+    "name": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric",
+    "description": "The fabric decides how a cap looks, feels and lasts. Here is a simple way to match the material to the season and the customer.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/choosing-cap-fabric/",
+    "datePublished": "2026-10-02"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric",
+      "item": "https://auraglobalindustries.com/blog/choosing-cap-fabric/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/embroidery-vs-printing/": {
+  "title": "Embroidery or Print? How to Decorate Your Cap Logo | Aura",
+  "meta": {
+   "description": "Flat embroidery, 3D puff, patches and heat transfers each give a different result. Learn which suits your artwork.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Embroidery or Print? How to Decorate Your Cap Logo | Aura",
+   "og:description": "Flat embroidery, 3D puff, patches and heat transfers each give a different result. Learn which suits your artwork.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Embroidery or Print? How to Decorate Your Cap Logo",
+   "og:url": "https://auraglobalindustries.com/blog/embroidery-vs-printing/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Embroidery or Print? How to Decorate Your Cap Logo | Aura",
+   "twitter:description": "Flat embroidery, 3D puff, patches and heat transfers each give a different result. Learn which suits your artwork.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/embroidery-vs-printing/#page",
+    "url": "https://auraglobalindustries.com/blog/embroidery-vs-printing/",
+    "name": "Embroidery or Print? How to Decorate Your Cap Logo",
+    "description": "Flat embroidery, 3D puff, patches and heat transfers each give a different result. Learn which suits your artwork.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Embroidery or Print? How to Decorate Your Cap Logo",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/embroidery-vs-printing/",
+    "datePublished": "2026-09-24"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Embroidery or Print? How to Decorate Your Cap Logo",
+      "item": "https://auraglobalindustries.com/blog/embroidery-vs-printing/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/from-sample-to-bulk/": {
+  "title": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory | Aura",
+  "meta": {
+   "description": "A clear brief and an approved sample save weeks. This is the usual path from first enquiry to shipment.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory | Aura",
+   "og:description": "A clear brief and an approved sample save weeks. This is the usual path from first enquiry to shipment.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory",
+   "og:url": "https://auraglobalindustries.com/blog/from-sample-to-bulk/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory | Aura",
+   "twitter:description": "A clear brief and an approved sample save weeks. This is the usual path from first enquiry to shipment.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/from-sample-to-bulk/#page",
+    "url": "https://auraglobalindustries.com/blog/from-sample-to-bulk/",
+    "name": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory",
+    "description": "A clear brief and an approved sample save weeks. This is the usual path from first enquiry to shipment.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/from-sample-to-bulk/",
+    "datePublished": "2026-09-15"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "From Sample to Bulk Order: What to Expect When Working With a Cap Factory",
+      "item": "https://auraglobalindustries.com/blog/from-sample-to-bulk/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/what-makes-a-well-made-cap/": {
+  "title": "What Makes a Well-Made Cap? Five Things to Check Before You Order | Aura",
+  "meta": {
+   "description": "Stitching, panel alignment, crown shape, sweatband and closure: a quick checklist for judging cap quality.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "What Makes a Well-Made Cap? Five Things to Check Before You Order | Aura",
+   "og:description": "Stitching, panel alignment, crown shape, sweatband and closure: a quick checklist for judging cap quality.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "What Makes a Well-Made Cap? Five Things to Check Before You Order",
+   "og:url": "https://auraglobalindustries.com/blog/what-makes-a-well-made-cap/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "What Makes a Well-Made Cap? Five Things to Check Before You Order | Aura",
+   "twitter:description": "Stitching, panel alignment, crown shape, sweatband and closure: a quick checklist for judging cap quality.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/what-makes-a-well-made-cap/#page",
+    "url": "https://auraglobalindustries.com/blog/what-makes-a-well-made-cap/",
+    "name": "What Makes a Well-Made Cap? Five Things to Check Before You Order",
+    "description": "Stitching, panel alignment, crown shape, sweatband and closure: a quick checklist for judging cap quality.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "What Makes a Well-Made Cap? Five Things to Check Before You Order",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/what-makes-a-well-made-cap/",
+    "datePublished": "2026-09-05"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "What Makes a Well-Made Cap? Five Things to Check Before You Order",
+      "item": "https://auraglobalindustries.com/blog/what-makes-a-well-made-cap/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/custom-caps-usa/": {
+  "title": "Custom Caps for US Brands and Events | Aura Global Industries",
+  "meta": {
+   "description": "Ordering embroidered caps for a US event? Plan your sample, check logo placement, split cartons between venues and request a quote for 500 caps.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Custom Caps for US Brands and Events | Aura Global Industries",
+   "og:description": "Ordering embroidered caps for a US event? Plan your sample, check logo placement, split cartons between venues and request a quote for 500 caps.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Custom Caps for US Brands and Events",
+   "og:url": "https://auraglobalindustries.com/blog/custom-caps-usa/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Custom Caps for US Brands and Events | Aura Global Industries",
+   "twitter:description": "Ordering embroidered caps for a US event? Plan your sample, check logo placement, split cartons between venues and request a quote for 500 caps.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/custom-caps-usa/#page",
+    "url": "https://auraglobalindustries.com/blog/custom-caps-usa/",
+    "name": "Custom Caps for US Brands and Events",
+    "description": "Ordering embroidered caps for a US event? Plan your sample, check logo placement, split cartons between venues and request a quote for 500 caps.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Custom Caps for US Brands and Events",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/custom-caps-usa/"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Custom Caps for US Brands and Events",
+      "item": "https://auraglobalindustries.com/blog/custom-caps-usa/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/private-label-canada/": {
+  "title": "Private Label Caps and Leather Goods for Canada | Aura Global Industries",
+  "meta": {
+   "description": "A Canadian retail buying guide to custom caps and leather accessories. Prepare bilingual artwork, store allocations and a freight quote by postal code.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Private Label Caps and Leather Goods for Canada | Aura Global Industries",
+   "og:description": "A Canadian retail buying guide to custom caps and leather accessories. Prepare bilingual artwork, store allocations and a freight quote by postal code.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "Private Label Caps and Leather Goods for Canada",
+   "og:url": "https://auraglobalindustries.com/blog/private-label-canada/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Private Label Caps and Leather Goods for Canada | Aura Global Industries",
+   "twitter:description": "A Canadian retail buying guide to custom caps and leather accessories. Prepare bilingual artwork, store allocations and a freight quote by postal code.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/private-label-canada/#page",
+    "url": "https://auraglobalindustries.com/blog/private-label-canada/",
+    "name": "Private Label Caps and Leather Goods for Canada",
+    "description": "A Canadian retail buying guide to custom caps and leather accessories. Prepare bilingual artwork, store allocations and a freight quote by postal code.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Private Label Caps and Leather Goods for Canada",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/private-label-canada/"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Private Label Caps and Leather Goods for Canada",
+      "item": "https://auraglobalindustries.com/blog/private-label-canada/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/wholesale-leather-europe/": {
+  "title": "Wholesale Leather Goods and Custom Caps for Europe | Aura",
+  "meta": {
+   "description": "Sourcing leather jackets or caps for European stores? Check measurements, finishes and logo samples, then compare regional packing and delivery options.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "Wholesale Leather Goods and Custom Caps for Europe | Aura",
+   "og:description": "Sourcing leather jackets or caps for European stores? Check measurements, finishes and logo samples, then compare regional packing and delivery options.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-leather.webp",
+   "og:image:alt": "Wholesale Leather Goods and Custom Caps for Europe",
+   "og:url": "https://auraglobalindustries.com/blog/wholesale-leather-europe/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "Wholesale Leather Goods and Custom Caps for Europe | Aura",
+   "twitter:description": "Sourcing leather jackets or caps for European stores? Check measurements, finishes and logo samples, then compare regional packing and delivery options.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-leather.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/wholesale-leather-europe/#page",
+    "url": "https://auraglobalindustries.com/blog/wholesale-leather-europe/",
+    "name": "Wholesale Leather Goods and Custom Caps for Europe",
+    "description": "Sourcing leather jackets or caps for European stores? Check measurements, finishes and logo samples, then compare regional packing and delivery options.",
+    "image": "https://auraglobalindustries.com/images/aura-leather.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "Wholesale Leather Goods and Custom Caps for Europe",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/wholesale-leather-europe/"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Wholesale Leather Goods and Custom Caps for Europe",
+      "item": "https://auraglobalindustries.com/blog/wholesale-leather-europe/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/compare-wholesale-cap-quotes/": {
+  "title": "How to Compare Wholesale Cap Quotes | Aura Global Industries",
+  "meta": {
+   "description": "Compare wholesale cap prices on equal terms. Separate sample fees, logo setup, packing and freight from the unit cost before ordering.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "How to Compare Wholesale Cap Quotes | Aura Global Industries",
+   "og:description": "Compare wholesale cap prices on equal terms. Separate sample fees, logo setup, packing and freight from the unit cost before ordering.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "How to Compare Wholesale Cap Quotes",
+   "og:url": "https://auraglobalindustries.com/blog/compare-wholesale-cap-quotes/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "How to Compare Wholesale Cap Quotes | Aura Global Industries",
+   "twitter:description": "Compare wholesale cap prices on equal terms. Separate sample fees, logo setup, packing and freight from the unit cost before ordering.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/compare-wholesale-cap-quotes/#page",
+    "url": "https://auraglobalindustries.com/blog/compare-wholesale-cap-quotes/",
+    "name": "How to Compare Wholesale Cap Quotes",
+    "description": "Compare wholesale cap prices on equal terms. Separate sample fees, logo setup, packing and freight from the unit cost before ordering.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "How to Compare Wholesale Cap Quotes",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/compare-wholesale-cap-quotes/"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Compare Wholesale Cap Quotes",
+      "item": "https://auraglobalindustries.com/blog/compare-wholesale-cap-quotes/"
+     }
+    ]
+   }
+  ]
+ },
+ "/blog/private-label-cap-order-brief/": {
+  "title": "How to Write a Private Label Cap Order Brief | Aura Global Industries",
+  "meta": {
+   "description": "Write a private label cap brief with quantities by colour, artwork dimensions and a sample approval process for your next collection.",
+   "robots": "index,follow,max-image-preview:large",
+   "og:title": "How to Write a Private Label Cap Order Brief | Aura Global Industries",
+   "og:description": "Write a private label cap brief with quantities by colour, artwork dimensions and a sample approval process for your next collection.",
+   "og:site_name": "Aura Global Industries",
+   "og:image": "https://auraglobalindustries.com/images/aura-caps.webp",
+   "og:image:alt": "How to Write a Private Label Cap Order Brief",
+   "og:url": "https://auraglobalindustries.com/blog/private-label-cap-order-brief/",
+   "og:type": "article",
+   "twitter:card": "summary_large_image",
+   "twitter:title": "How to Write a Private Label Cap Order Brief | Aura Global Industries",
+   "twitter:description": "Write a private label cap brief with quantities by colour, artwork dimensions and a sample approval process for your next collection.",
+   "twitter:image": "https://auraglobalindustries.com/images/aura-caps.webp"
+  },
+  "graph": [
+   {
+    "@id": "https://auraglobalindustries.com/#organization",
+    "@type": "Organization",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "logo": "https://auraglobalindustries.com/images/logo.png",
+    "email": "auraglobalindustries@gmail.com",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Karachi",
+     "addressCountry": "PK"
+    },
+    "areaServed": [
+     "United States",
+     "Canada",
+     "Europe",
+     "Australia"
+    ]
+   },
+   {
+    "@id": "https://auraglobalindustries.com/#website",
+    "@type": "WebSite",
+    "name": "Aura Global Industries",
+    "url": "https://auraglobalindustries.com/",
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    }
+   },
+   {
+    "@type": "Article",
+    "@id": "https://auraglobalindustries.com/blog/private-label-cap-order-brief/#page",
+    "url": "https://auraglobalindustries.com/blog/private-label-cap-order-brief/",
+    "name": "How to Write a Private Label Cap Order Brief",
+    "description": "Write a private label cap brief with quantities by colour, artwork dimensions and a sample approval process for your next collection.",
+    "image": "https://auraglobalindustries.com/images/aura-caps.webp",
+    "inLanguage": "en",
+    "isPartOf": {
+     "@id": "https://auraglobalindustries.com/#website"
+    },
+    "publisher": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "headline": "How to Write a Private Label Cap Order Brief",
+    "author": {
+     "@id": "https://auraglobalindustries.com/#organization"
+    },
+    "mainEntityOfPage": "https://auraglobalindustries.com/blog/private-label-cap-order-brief/"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://auraglobalindustries.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cap & Leather Buying Guides",
+      "item": "https://auraglobalindustries.com/blog/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Write a Private Label Cap Order Brief",
+      "item": "https://auraglobalindustries.com/blog/private-label-cap-order-brief/"
+     }
+    ]
+   }
+  ]
+ }
+}

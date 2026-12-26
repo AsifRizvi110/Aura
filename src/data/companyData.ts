@@ -26,14 +26,14 @@ export const COMPANY_INFO = {
       role: 'Partner',
       bio: 'Directing strategic business operations, global client relationships, and export supply chain management at Aura Global Industries.',
       imageAlt: 'Syed Hashim Hussain Rizvi - Partner at Aura Global Industries',
-      imageUrl: '/images/hashim.jpg'
+      imageUrl: '/images/hashim.jpg.webp'
     },
     {
       name: 'Syed Masoom Raza',
       role: 'Partner',
       bio: 'Overseeing modern manufacturing operations, technical pattern engineering, quality assurance protocols, and factory production standards.',
       imageAlt: 'Syed Masoom Raza - Partner at Aura Global Industries',
-      imageUrl: '/images/masoom.jpeg'
+      imageUrl: '/images/masoom.jpeg.webp'
     }
   ] as PartnerProfile[]
 };
@@ -84,7 +84,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Dad Caps',
     slug: 'dad-cap',
     description: 'Unstructured relaxed crowns crafted from soft enzyme-washed cotton twill with pre-curved visors.',
-    imageUrl: '/images/Embroidered Washed Dad Cap.jpg',
+    imageUrl: '/images/Embroidered Washed Dad Cap.jpg.webp',
     itemCount: 'Vintage Washed Finishes'
   },
   {
@@ -92,7 +92,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Flat Brim Caps',
     slug: 'flat-brim',
     description: 'Sharp urban aesthetics with multi-stitch flat visors, contrast under-brim fabrics, and rigid front panels.',
-    imageUrl: '/images/Flat Brim Snapback Pro.jpg',
+    imageUrl: '/images/Flat Brim Snapback Pro.jpg.webp',
     itemCount: 'Precision Edge Stitching'
   },
   {
@@ -100,7 +100,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Sports Caps',
     slug: 'sports',
     description: 'Lightweight moisture-wicking synthetic textiles with quick-dry sweatbands and reflective accents.',
-    imageUrl: '/images/Sports Performance Quick Dry Cap.jpg',
+    imageUrl: '/images/Sports Performance Quick Dry Cap.jpg.webp',
     itemCount: 'Technical Fabrics'
   },
   {
@@ -108,7 +108,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Mesh Caps',
     slug: 'mesh',
     description: 'All-around athletic mesh and hybrid ventilated caps engineered for hot climates and high activity.',
-    imageUrl: '/images/mesh Headwear Fabric.png',
+    imageUrl: '/images/mesh Headwear Fabric.png.webp',
     itemCount: 'Max Airflow Design'
   },
   {
@@ -116,7 +116,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Custom Caps',
     slug: 'custom',
     description: 'Full custom OEM/ODM development tailored to client tech packs, pantone dyes, and bespoke trims.',
-    imageUrl: '/images/Custom Logo Corduroy Cap.jpg',
+    imageUrl: '/images/Custom Logo Corduroy Cap.jpg.webp',
     itemCount: 'Bespoke Private Label'
   },
   {
@@ -124,7 +124,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Embroidered Caps',
     slug: 'embroidered',
     description: 'High-definition 3D puff embroidery, metallic thread accents, and high-density flat needlework.',
-    imageUrl: '/images/Multi Position Embroidered Cap.jpg',
+    imageUrl: '/images/Multi Position Embroidered Cap.jpg.webp',
     itemCount: '3D Puff & Flat Thread'
   },
   {
@@ -132,7 +132,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: 'Printed Caps',
     slug: 'printed',
     description: 'Silkscreen, rubberized high-build silicone, digital heat transfer, and all-over sublimation prints.',
-    imageUrl: '/images/All Over Sublimation & Silicone Printed Cap.jpg',
+    imageUrl: '/images/All Over Sublimation & Silicone Printed Cap.jpg.webp',
     itemCount: 'Silicone & Screen Print'
   }
 ];
@@ -204,7 +204,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
     closure: 'Self-Fabric Strap with Antique Brass Buckle',
     panels: '6-Panel Unstructured Soft Crown',
     customization: ['Micro-Embroidery', 'Distressed Bill Finish', 'Debossed Leather Patch', 'Custom Care Label'],
-    imageUrl: '/images/Embroidered Washed Dad Cap.jpg',
+    imageUrl: '/images/Embroidered Washed Dad Cap.jpg.webp',
     altText: 'Embroidered Washed Dad Cap in vintage chino cotton',
     featured: true
   },
@@ -218,7 +218,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
     closure: 'Elasticated Webbing with Quick-Release Clip',
     panels: '6-Panel Lightweight Ergonomic Crown',
     customization: ['Reflective 3M Prints', 'Silicone Gel Logo', 'Laser Perforation Patterns', 'Rubberized Pull Tab'],
-    imageUrl: '/images/Sports Performance Quick Dry Cap.jpg',
+    imageUrl: '/images/Sports Performance Quick Dry Cap.jpg.webp',
     altText: 'Sports Performance Cap with laser cut ventilation',
     featured: true
   },
@@ -245,7 +245,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
     closure: 'Matching Corduroy Strap with Brass Slider',
     panels: '6-Panel Unstructured Vintage Fit',
     customization: ['Braided Visor Rope', 'Direct Chainstitch Embroidery', 'Custom Satin Lining', 'Gold Embossed Label'],
-    imageUrl: '/images/Custom Logo Corduroy Cap.jpg',
+    imageUrl: '/images/Custom Logo Corduroy Cap.jpg.webp',
     altText: 'Custom Corduroy Cap with front visor rope'
   },
   {
@@ -258,7 +258,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
     closure: 'Dual-Color Snapback Closure',
     panels: '6-Panel High Profile Crown',
     customization: ['3D Metallic Puff Thread', 'Embroidered Eyelets', 'Printed Peak Underside', 'Internal Woven Label'],
-    imageUrl: '/images/Flat Brim Snapback Pro.jpg',
+    imageUrl: '/images/Flat Brim Snapback Pro.jpg.webp',
     altText: 'Flat Brim Snapback Pro Cap'
   },
   {
@@ -271,7 +271,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
     closure: 'Micro-Velcro Strap with Rubber Pull',
     panels: '5-Panel Lightweight Sport Crown',
     customization: ['Reflective Heat Seal Transfers', 'Custom Contrast Piping', 'Woven Brand Tab'],
-    imageUrl: '/images/Athletic Full Mesh Running Cap.jpg',
+    imageUrl: '/images/Athletic Full Mesh Running Cap.jpg.webp',
     altText: 'Athletic Full Mesh Running Cap'
   },
   {
@@ -284,7 +284,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
     closure: 'Metal Buckle with Embossed Logo',
     panels: '6-Panel Medium Profile Crown',
     customization: ['4-Location Embroidery', 'Chenille Appliqué', 'Custom Inner Binding', 'Branded Metal Hardware'],
-    imageUrl: '/images/Multi Position Embroidered Cap.jpg',
+    imageUrl: '/images/Multi Position Embroidered Cap.jpg.webp',
     altText: 'Multi-Position Embroidered Cap by Aura Global Industries'
   },
   {
@@ -297,7 +297,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
     closure: 'Printed Elastic Band or Plastic Snap',
     panels: '5-Panel Seamless Graphic Crown',
     customization: ['Photographic All-Over Print', '3D Silicone Gel Badge', 'Custom Printed Sweatband', 'Hangtag Packaging'],
-    imageUrl: '/images/All Over Sublimation & Silicone Printed Cap.jpg',
+    imageUrl: '/images/All Over Sublimation & Silicone Printed Cap.jpg.webp',
     altText: 'All-Over Sublimation and Silicone Printed Cap'
   }
 ];
@@ -310,7 +310,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'Breathable, soft, and comfortable natural fiber ideal for daily lifestyle caps, washed dad caps, and premium fashion headwear.',
     characteristics: ['Natural breathability', 'Soft skin-friendly touch', 'Excellent dye receptivity', 'Durable everyday wear'],
     bestFor: 'Dad Caps, Classic Baseball Caps, Lifestyle Brands',
-    imageUrl: '/images/Cotton Headwear Fabric.png'
+    imageUrl: '/images/Cotton Headwear Fabric.png.webp'
   },
   {
     id: 'fab-2',
@@ -319,7 +319,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'Distinctive diagonal weave offering exceptional tensile strength, clean embroidery stability, and crisp panel structure.',
     characteristics: ['Distinct diagonal weave', 'Stiff crown structure', 'Supports heavy 3D embroidery', 'Abrasion resistant'],
     bestFor: 'Structured 6-Panel Caps, Snapbacks, Corporate Uniforms',
-    imageUrl: '/images/Twill Headwear Fabric.png'
+    imageUrl: '/images/Twill Headwear Fabric.png.webp'
   },
   {
     id: 'fab-3',
@@ -328,7 +328,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'Engineered synthetic textile designed for moisture management, high color fastness, wrinkle resistance, and quick drying.',
     characteristics: ['Moisture-wicking', 'UV-resistant & colorfast', 'Quick drying', 'Lightweight & durable'],
     bestFor: 'Sports Performance, Outdoor Caps, Printed Caps',
-    imageUrl: '/images/Polyester Headwear Fabric.png'
+    imageUrl: '/images/Polyester Headwear Fabric.png.webp'
   },
   {
     id: 'fab-4',
@@ -337,7 +337,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'Authentic cotton denim with distinct texture, enzyme wash options, stone washes, and raw selvedge aesthetics.',
     characteristics: ['Rugged street appeal', 'Custom wash effects', 'Heavy structural weight', 'Timeless durability'],
     bestFor: 'Streetwear Caps, Vintage Collections, Custom Brands',
-    imageUrl: '/images/Denim Headwear Fabric.png'
+    imageUrl: '/images/Denim Headwear Fabric.png.webp'
   },
   {
     id: 'fab-5',
@@ -346,7 +346,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'Tightly woven plain weave fabric providing heavy-duty structural integrity and excellent tear resistance.',
     characteristics: ['Heavy duty weight', 'Clean flat surface', 'High tear resistance', 'Workwear durability'],
     bestFor: '5-Panel Camper Caps, Workwear Headwear, Outdoor Gear',
-    imageUrl: '/images/Canvas Headwear Fabric.png'
+    imageUrl: '/images/Canvas Headwear Fabric.png.webp'
   },
   {
     id: 'fab-6',
@@ -355,7 +355,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'High-airflow open knit mesh engineered to maximize air circulation while maintaining crown shape.',
     characteristics: ['Maximum airflow ventilation', 'Ultra lightweight', 'Flexible and resilient', 'Classic trucker aesthetic'],
     bestFor: 'Trucker Caps, Running Caps, Summer Headwear',
-    imageUrl: '/images/mesh Headwear Fabric.png'
+    imageUrl: '/images/mesh Headwear Fabric.png.webp'
   },
   {
     id: 'fab-7',
@@ -364,7 +364,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'Textured ribbed velvet pile fabric imparting a luxury vintage tactile feel and rich depth of color.',
     characteristics: ['Tactile ribbed texture', 'Warm luxury finish', 'Unique vintage appearance', 'Premium drape'],
     bestFor: 'Vintage Caps, Winter Collections, Boutique Apparel',
-    imageUrl: '/images/Corduroy Headwear Fabric.png'
+    imageUrl: '/images/Corduroy Headwear Fabric.png.webp'
   },
   {
     id: 'fab-8',
@@ -373,7 +373,7 @@ export const FABRIC_MATERIALS: FabricMaterial[] = [
     description: 'Specialty fabrics sourced and tailored according to client tech pack requirements, Pantone dyes, and custom textures.',
     characteristics: ['Custom Pantone matched', 'Bespoke weave patterns', 'Water-repellent coatings', 'Sustainable organic options'],
     bestFor: 'Private Label Fashion Brands, Specialty Contract Orders',
-    imageUrl: '/images/Custom Fabric Options Headwear Fabric.png'
+    imageUrl: '/images/Custom Fabric Options Headwear Fabric.png.webp'
   }
 ];
 
@@ -385,7 +385,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Every production batch begins with strict material inspection. We verify yarn count, GSM weight, tensile strength, and color consistency to ensure the fabric meets the exact client specification.',
     iconName: 'Layers',
     highlights: ['GSM Weight Verification', 'Colorfastness Lab Checks', 'Buckram Stiffness Grading'],
-    imageUrl: '/images/01 Fabric & Material Selection.png'
+    imageUrl: '/images/01 Fabric & Material Selection.png.webp'
   },
   {
     stepNumber: 2,
@@ -394,7 +394,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Our technical pattern engineers translate client tech packs into precise panel templates. Crown height, visor curve radius, sweatband depth, and seam allowances are calibrated down to the millimeter.',
     iconName: 'Compass',
     highlights: ['CAD Pattern Engineering', 'Crown Profile Calibration', 'Pre-Production Prototyping'],
-    imageUrl: '/images/02 Pattern & Design Development.png'
+    imageUrl: '/images/02 Pattern & Design Development.png.webp'
   },
   {
     stepNumber: 3,
@@ -403,7 +403,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Fabrics are layered and cut with heavy-duty precision dies. Accurate cutting guarantees identical panel sizing and zero distortion across thousands of production units.',
     iconName: 'Scissors',
     highlights: ['Multi-Ply Die Press Cutting', 'Zero-Distortion Tolerances', 'Precision Visor Core Cutting'],
-    imageUrl: '/images/03 Cutting.png'
+    imageUrl: '/images/03 Cutting.png.webp'
   },
   {
     stepNumber: 4,
@@ -412,7 +412,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Expert craftsmen assemble individual panels using specialized chainstitch and lockstitch machines. Seams are joined with high-tenacity polyester threads for superior durability.',
     iconName: 'Wrench',
     highlights: ['High-Tenacity Threading', 'Consistent Stitch Density (8-10 SPI)', 'Reinforced Stress Points'],
-    imageUrl: '/images/04 Stitching.png'
+    imageUrl: '/images/04 Stitching.png.webp'
   },
   {
     stepNumber: 5,
@@ -421,7 +421,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Front panels and components are customized using high-speed multi-head computerized embroidery systems with Madeira/Gunold threads, rubberized silicone prints, or high-definition heat transfers.',
     iconName: 'Sparkles',
     highlights: ['3D Puff Embroidery (3mm-5mm)', 'Multi-Color Flat Needlework', 'Silicone & Sublimation Printing'],
-    imageUrl: '/images/05 Embroidery  Printing.png'
+    imageUrl: '/images/05 Embroidery  Printing.png.webp'
   },
   {
     stepNumber: 6,
@@ -430,7 +430,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'All components converge: pre-curved or flat visors are inserted, moisture-wicking sweatbands are stitched, branded woven seam tapes are applied, and snap/buckle closures are securely anchored.',
     iconName: 'Cpu',
     highlights: ['Branded Seam Taping', 'Cushioned Sweatband Insertion', 'Hardware & Closure Attachment'],
-    imageUrl: '/images/06 Assembly.png'
+    imageUrl: '/images/06 Assembly.png.webp'
   },
   {
     stepNumber: 7,
@@ -439,7 +439,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Each unit undergoes stringent quality control. QA inspectors evaluate stitch integrity, eyelet placement, crown symmetry, embroidery alignment, and size uniformity against approved master samples.',
     iconName: 'ShieldCheck',
     highlights: ['100% In-Line QA Checks', 'Symmetry & Sizing Audits', 'Zero Loose Threads Guarantee'],
-    imageUrl: '/images/07 Quality Inspection.png'
+    imageUrl: '/images/07 Quality Inspection.png.webp'
   },
   {
     stepNumber: 8,
@@ -448,7 +448,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Caps are placed onto specialized heated pneumatic blocking molds to lock in their pristine shape. High-pressure steam eliminates wrinkles and activates internal fuses for a sharp showroom silhouette.',
     iconName: 'Flame',
     highlights: ['Heated Mold Steam Blocking', 'Crown Shape Setting', 'Ultrasonic Thread Trimming'],
-    imageUrl: '/images/08 Final Finishing.png'
+    imageUrl: '/images/08 Final Finishing.png.webp'
   },
   {
     stepNumber: 9,
@@ -457,7 +457,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Finished caps are fitted with cardboard crown protectors to preserve shape during transit, poly-bagged individually or in sets, barcoded, and packed into heavy 5-ply export master cartons.',
     iconName: 'PackageCheck',
     highlights: ['Crown Shape Cardboard Inserts', 'Custom Branded Polybags & Tags', '5-Ply Export Master Cartons'],
-    imageUrl: '/images/09 Packaging.png'
+    imageUrl: '/images/09 Packaging.png.webp'
   },
   {
     stepNumber: 10,
@@ -466,7 +466,7 @@ export const MANUFACTURING_STEPS: ManufacturingStep[] = [
     detailedDesc: 'Orders are dispatched from our Karachi manufacturing facility directly to Karachi Port (Qasim/KPT) or Jinnah International Airport for seamless international delivery worldwide.',
     iconName: 'Globe',
     highlights: ['Direct Karachi Sea & Air Logistics', 'Complete Export Documentation', 'Worldwide Freight Forwarding'],
-    imageUrl: '/images/10 Dispatch.png'
+    imageUrl: '/images/10 Dispatch.png.webp'
   }
 ];
 
@@ -547,13 +547,9 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-moq-1',
     category: 'moq',
     categoryLabel: 'Minimum Order Quantities (MOQs)',
-    question: 'What is your Minimum Order Quantity (MOQ) for custom cap manufacturing?',
-    answer: 'Our standard Minimum Order Quantity (MOQ) for fully customized private label caps is 100 to 300 pieces per design and colorway using our extensive library of stocked premium fabrics (such as heavy brushed cotton, structured twill, acrylic-wool, and breathable sports meshes). For bespoke Pantone-dyed fabrics or custom-molded metal buckle hardware, the typical MOQ starts at 500 pieces.',
-    highlights: [
-      'Standard MOQ: 100–300 pcs per style/colorway',
-      'Prototype sampling: 1–5 physical pre-production pieces',
-      'Custom Pantone-dyed fabrics: 500+ pcs'
-    ]
+    question: 'What is the minimum order for caps and leather goods?',
+    answer: 'Bulk orders start at 500 pieces for caps and 100 pieces for leather goods. Select Sample inquiry in the quote form to request sample pricing and delivery details before placing a bulk order.',
+    highlights: ['Caps: 500 pieces','Leather goods: 100 pieces','Sample inquiries welcome']
   },
   {
     id: 'faq-moq-2',

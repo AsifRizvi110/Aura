@@ -1,3 +1,4 @@
+import {ManufacturingMenu} from './ManufacturingMenu';
 import React, { useState, useEffect } from 'react';
 import { PageId } from '../types';
 import { AuraLogo } from './AuraLogo';
@@ -17,7 +18,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   onNavigate,
   onOpenQuoteModal
 }) => {
-  const { t } = useLanguage();
+  const { t, currentLanguage } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -33,6 +34,8 @@ export const Navbar: React.FC<NavbarProps> = ({
  const navItems: { id: PageId; labelKey: string; defaultLabel: string }[] = [
   { id: 'home', labelKey: 'nav.home', defaultLabel: 'Home' },
   { id: 'products', labelKey: 'nav.products', defaultLabel: 'Products' },
+  { id: 'leather', labelKey:'nav.leather', defaultLabel:'Leather' },
+  { id: 'jacket', labelKey:'nav.jacket', defaultLabel:'3D Jacket' },
   { id: 'tactical', labelKey: 'nav.tactical', defaultLabel: 'Tactical Headwear' },
   { id: 'manufacturing', labelKey: 'nav.manufacturing', defaultLabel: 'Manufacturing' },
   { id: 'about', labelKey: 'nav.about', defaultLabel: 'About' },
@@ -43,15 +46,15 @@ export const Navbar: React.FC<NavbarProps> = ({
   const handleNavClick = (pageId: PageId) => {
     onNavigate(pageId);
     setMobileMenuOpen(false);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+
   };
 
   return (
     <header
       id="main-navigation-header"
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-200 border-b ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-150 border-b ${
         isScrolled
-          ? 'bg-[#0F0F0F]/95 backdrop-blur-md border-white/10 py-3 shadow-2xl'
+          ? 'bg-[#0F0F0F]/95 backdrop-blur-md border-white/10 py-3.5 shadow-2xl'
           : 'bg-[#0F0F0F] border-white/10 py-3.5'
       }`}
     >
@@ -85,14 +88,16 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Company Logo */}
         <AuraLogo
           size="md"
-          showTagline={!isScrolled}
+          showTagline={true}
           onClick={() => handleNavClick('home')}
         />
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-xs font-semibold uppercase tracking-widest" aria-label="Primary navigation">
+        <nav className="hidden xl:flex items-center gap-3 text-[11px] whitespace-nowrap font-semibold uppercase tracking-wider" aria-label="Primary navigation">
           {navItems.map((item) => {
             const isActive = currentPage === item.id;
+            if(item.id==='jacket') return <React.Fragment key="studio"><ManufacturingMenu studio={onNavigate} active={currentPage==='home' && ['#cap','#jacket'].includes(location.hash)} onChoose={()=>setMobileMenuOpen(false)}/></React.Fragment>;
+            if(item.id==='manufacturing')return <React.Fragment key={item.id}><ManufacturingMenu active={isActive} onChoose={()=>setMobileMenuOpen(false)}/></React.Fragment>;
             return (
               <button
                 key={item.id}
@@ -115,13 +120,13 @@ export const Navbar: React.FC<NavbarProps> = ({
         </nav>
 
         {/* Desktop CTA & Language Switcher Toggle */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden xl:flex items-center gap-3">
           <LanguageSwitcher />
 
           <button
             id="nav-get-quote-btn"
             onClick={onOpenQuoteModal}
-            aria-label="Request a custom cap production quote"
+            aria-label="Request a custom production quote"
             className="sleek-btn-white px-5 py-2 rounded-sm hover:bg-[#D4AF37] hover:text-white transition-all cursor-pointer flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider"
           >
             <span>{t('nav.getQuote', 'Get a Quote')}</span>
@@ -130,16 +135,16 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
 
         {/* Mobile Controls (Language Switcher + Quote + Hamburger) */}
-        <div className="flex md:hidden items-center gap-2">
+        <div className="flex xl:hidden items-center gap-2">
           <LanguageSwitcher />
 
           <button
             id="mobile-quote-btn"
             onClick={onOpenQuoteModal}
-            aria-label="Request a custom cap production quote"
+            aria-label="Request a custom production quote"
             className="sleek-btn-primary px-2.5 py-1.5 rounded-sm text-[10px] uppercase font-bold"
           >
-            {t('nav.getQuote', 'Quote')}
+            {currentLanguage==='en' ? 'Quote' : ({ur:'قیمت',ar:'السعر',de:'Angebot',es:'Precio'})[currentLanguage]}
           </button>
 
           <button
@@ -158,13 +163,15 @@ export const Navbar: React.FC<NavbarProps> = ({
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <nav
-          id="mobile-navigation-drawer"
+          id="mobile-navigation-drawer" style={{maxHeight:"77dvh",overflowY:"auto"}}
           aria-label="Mobile navigation"
-          className="md:hidden bg-[#0A0A0A] border-b border-white/10 px-6 py-6 space-y-4 shadow-2xl animate-in fade-in slide-in-from-top-4 duration-200"
+          className="xl:hidden bg-[#0A0A0A] border-b border-white/10 px-6 py-6 space-y-4 shadow-2xl animate-in fade-in slide-in-from-top-4 duration-200"
         >
           <div className="flex flex-col space-y-2">
             {navItems.map((item) => {
               const isActive = currentPage === item.id;
+              if(item.id==='jacket') return <React.Fragment key="studio"><ManufacturingMenu mobile studio={onNavigate} active={currentPage==='home' && ['#cap','#jacket'].includes(location.hash)} onChoose={()=>setMobileMenuOpen(false)}/></React.Fragment>;
+            if(item.id==='manufacturing')return <React.Fragment key={item.id}><ManufacturingMenu mobile active={isActive} onChoose={()=>setMobileMenuOpen(false)}/></React.Fragment>;
               return (
                 <button
                   key={item.id}
@@ -188,7 +195,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 setMobileMenuOpen(false);
                 onOpenQuoteModal();
               }}
-              aria-label="Request a custom cap production quote"
+              aria-label="Request a custom production quote"
               className="w-full sleek-btn-primary py-3 rounded-sm text-center font-bold text-xs flex items-center justify-center gap-2"
             >
               <span>{t('nav.getQuote', 'Get a Custom Quote')}</span>

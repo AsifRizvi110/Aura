@@ -1,0 +1,70 @@
+AURA GLOBAL INDUSTRIES  |  COMPLETE WEBSITE SOURCE
+React navigation + SEO | GitHub source
+
+WINDOWS PAR WEBSITE KHOLNA
+1. Source ZIP ko Extract All karein. Node.js 24 install hona chahiye.
+2. Pehle npm ci aur npm run build chalayein. Phir START.cmd par double-click karein. Terminal khula rakhein.
+3. Browser mein http://localhost:3000 kholein. Band karne ke liye Ctrl+C dabayein.
+4. VS Code mein File > Open Folder se poora Aura-Complete-React folder kholein.
+   Sirf index.html kholne se dashboard ya forms nahi chalenge.
+
+LOCAL ADMIN
+Local copy ka database alag hai. Live passwords aur customer messages is mein nahi hain.
+Server chalte waqt HASHIM.cmd ya MASOOM.cmd chalayein. Apna private activation
+code copy karein. Yeh 30 minute valid hai. Doosra code pehla cancel kar dega.
+http://localhost:3000/partner/?setup par email aur code manually likhein.
+Hashim    owner1@example.test
+Masoom    owner2@example.test
+Purani live setup file local copy mein use na karein.
+Phone par Authenticator app se QR scan karein. Local account ko alag naam dein.
+15 ya us se zyada characters ka password banayein aur app ke 6 digits likhein.
+Recovery code private jagah save karein. Agli baar logo par double-click karein.
+Database data/aura.sqlite mein banta hai. Is folder ko upload ya share na karein.
+
+DEVELOPMENT
+Build ko chalane ke liye sirf Node.js 24 chahiye. Mac/Linux mein
+node server.mjs chalayein. Local codes ke liye alag private terminal mein
+node server.mjs invite 1  (Hashim) ya node server.mjs invite 2  (Masoom).
+Code edit karne ke baad project root mein commands chalayein
+  npm ci
+  npm run build
+  npm run lint
+  npm run test:seo
+  node scripts/test-inquiries.mjs
+  node --import tsx scripts/test-mail.mjs
+  node server.mjs
+npm run dev sirf Vite frontend kholta hai. Full application ke liye build ke
+baad server.mjs restart karein. Build scripts aur entry pages ko saath rakhein.
+
+SOURCE MAP
+src/                 React, TypeScript, 3D studios, languages, blog and forms
+public/              Images, model, video and other static assets
+worker/              Dashboard, inquiries, login, QR, WhatsApp integration
+drizzle/             Four ordered database migrations
+scripts/             Build and automated tests
+dist/                Prebuilt client and server. Shared assets read from public/
+server.mjs           Added Node 24 and SQLite server for a separate installation
+
+HOSTING AND DATA
+
+For an independent Node installation, use one persistent private DATA_DIR,
+a TLS reverse proxy, HTTPS PUBLIC_ORIGIN without a trailing slash, rate limits
+and secure backups. PORT defaults to 3000 and HOST to 127.0.0.1.
+Only expose the application through the server. Never serve the project root.
+Run invite commands in the same environment with the same DATA_DIR.
+This package does not migrate any existing accounts or live customer data.
+Never commit or publish the data directory, credentials or recovery codes.
+
+INTEGRATIONS
+EmailJS client configuration is in src/lib/inquiries.ts. Submitting a form
+can send real email. Verify the authorized domain and templates before use.
+Automatic WhatsApp needs WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TEMPLATE
+and optionally WHATSAPP_LANGUAGE in server environment settings. No credentials
+are bundled. External delivery tests use mocks. The legacy api/chat.js file
+is included for source completeness and is not mounted by the Node server.
+Review public client identifiers and service configuration before rehosting.
+
+GOOGLE SEARCH / SEO
+Read SEO-GUIDE.md before publishing at a new domain. Change SITE_ORIGIN for
+a different domain, then rebuild. Scripts regenerate HTML and sitemap files.
+The local SEO test also checks shared public assets.

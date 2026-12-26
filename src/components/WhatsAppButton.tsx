@@ -1,3 +1,4 @@
+import {useCopy} from '../i18n/locale'
 import React, { useState } from 'react';
 import { AuraLogo } from './AuraLogo';
 import {
@@ -12,25 +13,28 @@ import {
 } from 'lucide-react';
 
 interface WhatsAppButtonProps {
+  leatherPage?: boolean;
   phoneNumber?: string;
   defaultMessage?: string;
 }
 
 export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
-  phoneNumber = '923421509973',
+  leatherPage=false, phoneNumber = '923421509973',
   defaultMessage = 'Hello Aura Global Industries! I am interested in custom cap manufacturing for my brand. Please share pricing and catalogue details.'
 }) => {
   const [isOpen, setIsOpen] = useState(false);
-  const [customMsg, setCustomMsg] = useState(defaultMessage);
+  const copy = useCopy();
+  const [draft,setCustomMsg]=useState<string|null>(null)
+  const customMsg=draft ?? copy(leatherPage?'Hello Aura, please share leather product availability and sample terms.':defaultMessage);
 
   const presetMessages = [
     {
-      label: 'Request Cap Quote',
-      text: 'Hi Aura Global Industries, I would like to get a quote for a custom bulk cap manufacturing order.'
+      label: leatherPage?'Leather inquiry':'Request Cap Quote',
+      text: leatherPage?'Hi Aura, please confirm leather samples and bulk quote options.':'Hi Aura Global Industries, I would like to get a quote for a custom bulk cap manufacturing order.'
     },
     {
       label: 'Sample / Prototype',
-      text: 'Hi! Can you provide lead times and cost for 1-5 pre-production physical samples with 3D embroidery?'
+      text: leatherPage?'Please share sample pricing and lead times for leather goods.':'Please share sample pricing and lead times for custom caps.'
     },
     {
       label: 'MOQ & Export Rates',
@@ -99,7 +103,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
             {/* Direct Notice */}
             <div className="p-2.5 rounded-sm bg-[#141414] border border-white/5 space-y-1">
               <p className="text-xs text-zinc-300 leading-relaxed font-sans">
-                Connect directly with our export production team for instant sample inquiries, tech pack reviews, and bulk cap quotation.
+                Connect directly with our export production team for instant sample inquiries, tech pack reviews, and bulk quotations.
               </p>
               <div className="flex items-center justify-between text-[10px] text-zinc-500 font-mono pt-1 flex-wrap gap-1">
                 <span className="flex items-center gap-1">
@@ -121,8 +125,8 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
                   <button
                     key={idx}
                     onClick={() => {
-                      setCustomMsg(preset.text);
-                      handleOpenWhatsApp(preset.text);
+                      setCustomMsg(copy(preset.text));
+                      handleOpenWhatsApp(copy(preset.text));
                     }}
                     className="w-full text-left px-2.5 py-1.5 rounded-sm bg-[#121212] hover:bg-emerald-950/40 border border-white/10 hover:border-emerald-500/40 text-[11px] text-zinc-300 hover:text-white transition-all flex items-center justify-between group cursor-pointer"
                   >

@@ -1,3 +1,4 @@
+import {useCopy} from '../i18n/locale'
 import React, { useState } from 'react';
 import { PageId } from '../types';
 import { COMPANY_INFO, FAQ_ITEMS } from '../data/companyData';
@@ -29,6 +30,7 @@ interface AboutPageProps {
 }
 
 export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenQuoteModal }) => {
+  const localize = useCopy();
   const [selectedFaqCategory, setSelectedFaqCategory] = useState<string>('all');
   const [faqSearchQuery, setFaqSearchQuery] = useState<string>('');
   const [expandedFaqId, setExpandedFaqId] = useState<string | null>('faq-moq-1');
@@ -56,9 +58,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenQuoteMod
   const filteredFaqs = FAQ_ITEMS.filter((faq) => {
     const matchesCategory = selectedFaqCategory === 'all' || faq.category === selectedFaqCategory;
     const matchesSearch =
-      faq.question.toLowerCase().includes(faqSearchQuery.toLowerCase()) ||
-      faq.answer.toLowerCase().includes(faqSearchQuery.toLowerCase()) ||
-      faq.categoryLabel.toLowerCase().includes(faqSearchQuery.toLowerCase()) ||
+      (faq.question+" "+localize(faq.question)).toLowerCase().includes(faqSearchQuery.toLowerCase()) ||
+      (faq.answer+" "+localize(faq.answer)).toLowerCase().includes(faqSearchQuery.toLowerCase()) ||
+      (faq.categoryLabel+" "+localize(faq.categoryLabel)).toLowerCase().includes(faqSearchQuery.toLowerCase()) ||
       (faq.highlights && faq.highlights.some(h => h.toLowerCase().includes(faqSearchQuery.toLowerCase())));
 
     return matchesCategory && matchesSearch;
@@ -68,46 +70,17 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenQuoteMod
     setExpandedFaqId(prev => (prev === id ? null : id));
   };
 
-  // Schema.org structured data (Organization / LocalBusiness) — helps Google
-  // show rich results (address, contact, logo) for this page. Rendered as
-  // JSON-LD, invisible to users, read by search engine crawlers.
-  const organizationSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'ClothingStore',
-    name: 'Aura Global Industries',
-    description:
-      'Professional cap manufacturer based in Karachi, Pakistan, delivering premium-quality custom caps, OEM/ODM headwear manufacturing, and private label production for local and international businesses.',
-    email: 'auraglobalindustries@gmail.com',
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Nazimabad, Karachi',
-      addressCountry: 'PK'
-    },
-    areaServed: 'Worldwide',
-    makesOffer: {
-      '@type': 'Offer',
-      itemOffered: {
-        '@type': 'Product',
-        name: 'Custom Manufactured Caps & Headwear (OEM/ODM)'
-      }
-    }
-  };
-
   return (
     <div id="about-page-root" className="pt-28 sm:pt-36 pb-20 space-y-20">
-      {/* SEO: structured data so search engines understand this is a
-          Karachi-based cap manufacturer (helps rich snippets / local SEO) */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
+
+
 
       {/* ========================================================================= */}
       {/* 1. PAGE HEADER */}
       {/* ========================================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 flex flex-col items-center">
-        <div className="p-6 rounded-sm bg-[#0E0E0E]/90 border border-amber-500/20 shadow-[0_10px_35px_rgba(245,158,11,0.1)] inline-block">
-          <AuraLogo size="xl" showTagline={true} />
+        <div className="p-3 sm:p-6 rounded-sm bg-[#0E0E0E]/90 border border-amber-500/20 shadow-[0_10px_35px_rgba(245,158,11,0.1)] inline-block">
+          <AuraLogo size="md" showTagline={true} />
         </div>
 
         <div className="inline-flex items-center gap-2 px-3 py-1 border border-[#D4AF37]/30 text-[#D4AF37] text-[10px] uppercase tracking-[0.25em] font-semibold rounded-sm bg-[#0F0F0F]">
@@ -170,7 +143,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenQuoteMod
   >
     <video
       src="/images/Workers_manufacturing_caps_in_fa…_202608200317.mp4"
-      poster="/images/factory-workers-manufacturing-caps-poster.jpg"
+      poster="/images/04 Stitching.png.webp"
       autoPlay
       muted
       loop
@@ -379,7 +352,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenQuoteMod
               </span>
 
               <span className="text-xs font-bold text-white uppercase font-mono">
-                100 - 300 Pcs
+                Caps 500 · Leather 100
               </span>
             </div>
 
@@ -550,12 +523,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenQuoteMod
               <h2 className="font-heading text-2xl sm:text-4xl font-extrabold text-white uppercase tracking-tight">
                 Our Factory
               </h2>
-              
+
 
               <p className="text-sm text-zinc-300 font-medium">
                 Nazimabad, Karachi, Pakistan
               </p>
-              
+
             </div>
 
             <button
@@ -568,9 +541,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenQuoteMod
           </div>
 
           {/* Interactive Map Visual Representation */}
-          
+
             {/* Real Map Background */}
-<div className="relative rounded-sm overflow-hidden border border-white/10 bg-black aspect-[21/9] min-h-[280px]">
+<div className="relative rounded-sm overflow-hidden border border-white/10 bg-black w-full md:aspect-[21/9] min-h-[300px]">
 
   {/* Karachi / Nazimabad Map */}
   <iframe

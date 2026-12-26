@@ -1,3 +1,4 @@
+import {OwnerLogin} from './OwnerLogin'
 import React from 'react';
 
 interface AuraLogoProps {
@@ -26,13 +27,41 @@ export const AuraLogo: React.FC<AuraLogoProps> = ({
 
   const currentSize = sizeConfig[size] || sizeConfig.md;
 
-  return (
+  const timer=React.useRef<number|null>(null)
+  const [login,setLogin]=React.useState(false)
+  const interactive=variant==='full' && (size==='md'||!!onClick)
+  function cancelClick(){
+    if(timer.current!==null)window.clearTimeout(timer.current)
+    timer.current=null
+  }
+  React.useEffect(()=>cancelClick,[])
+  function activate(){
+    if(!interactive){ onClick?.();return }
+    if(timer.current!==null){
+      cancelClick()
+      setLogin(true)
+      return
+    }
+    timer.current=window.setTimeout(()=>{
+      timer.current=null
+      onClick?.()
+    },420)
+  }
+  return (<>
     <div
-      onClick={onClick}
+      onClick={activate}
+      style={{touchAction:'manipulation'}}
+      tabIndex={interactive?0:undefined}
+      onKeyDown={e=>{
+        if(interactive && !e.repeat && (e.key==='Enter'||e.key===' ')){
+          e.preventDefault()
+          activate()
+        }
+      }}
       className={`inline-flex items-center gap-3 select-none cursor-pointer group ${className}`}
-      id="aura-brand-logo"
+      id="aura-brand-logo" dir="ltr"
       title="Aura Global Industries - Together For A Stronger Future"
-      role="img"
+      role={interactive?'button':'img'}
       aria-label="Aura Global Industries logo — Together For A Stronger Future"
     >
       {/* 3D Metallic AG Globe Emblem SVG */}
@@ -297,5 +326,6 @@ export const AuraLogo: React.FC<AuraLogoProps> = ({
         </div>
       )}
     </div>
-  );
+    {login && <OwnerLogin close={()=>setLogin(false)}/>}
+  </>);
 };

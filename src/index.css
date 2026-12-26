@@ -131,3 +131,32 @@
 }
 
 
+
+@media (max-width: 639px) {
+  #main-navigation-header #aura-brand-logo { zoom: .68; }
+  #mobile-quote-btn { display: none; }
+}
+@media (max-width: 374px) {
+  #main-navigation-header #aura-brand-logo { zoom: .55; }
+}
+
+/* Reading direction follows the selected locale, including dialogs. */
+:lang(ur), :lang(ar) { letter-spacing: normal; }
+html[dir=rtl] :is(p,li,dd,dt,label,h1,h2,h3,h4,button,select,option) {letter-spacing:normal;line-height:1.65}
+html[dir=rtl] .text-left {text-align:start}
+html[dir=rtl] :is(input[type=email],input[type=tel],input[type=number],a[href^="tel:"],a[href^="mailto:"]) {direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] .ranges {text-align:start}
+html[dir=rtl] .ranges article {text-align:start}
+html:not([lang=en]) :is(button,a,select,label,h1,h2,h3,h4,p) {overflow-wrap:anywhere}
+html:not([lang=en]) #main-navigation-header nav {letter-spacing:normal}
+
+/* Keep the floating WhatsApp label clear of the contact fields and submit action. */
+body:has(#contact-page-root) #whatsapp-floating-trigger ~ div {display:none}
+#contact-form,#quote-modal-container {overflow-wrap:anywhere}
+#contact-submit-btn {max-width:calc(100% - 3rem)}
+
+html.scroll-smooth {scroll-behavior:auto;scrollbar-gutter:stable;background:#0a0a0a}
+@media (prefers-reduced-motion:no-preference) {
+  #page-content[data-enter] {animation:aura-enter 145ms ease-out}
+  @keyframes aura-enter {from{opacity:.76}to{opacity:1}}
+}

@@ -1,20 +1,13 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Aura Global Industries
 
-# Run and deploy your AI Studio app
+Use Node.js 24. Run `npm ci`, `npm run build`, then `node server.mjs`. Open http://localhost:3000. See START-HERE.txt for local enrollment and SEO-GUIDE.md for search configuration.
 
-This contains everything you need to run your app locally.
+## Hosting
 
-View your app in AI Studio: https://ai.studio/apps/850c9440-20ae-4996-827f-20031282c552
+GitHub Pages serves only dist/client. Its build uses VITE_STATIC_PAGES=true. Forms use EmailJS on static hosting. Verify allowed domains and templates. The logo offers a link to the existing hosted admin site. Pages submissions do not reach the separate dashboard database.
 
-## Run Locally
+For a full installation deploy the Node server behind HTTPS with persistent private storage. Set PUBLIC_ORIGIN and DATA_DIR. Set AURA_OWNERS to two comma-separated owner emails before startup and use the same environment for invite commands. Local defaults use reserved example addresses. Set WHATSAPP_TO to comma-separated international digits along with the Meta settings in START-HERE.txt. Never upload credentials or the local database.
 
-**Prerequisites:**  Node.js
+## Checks
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Run npm run lint, npm run test:seo, node scripts/test-inquiries.mjs and node --import tsx scripts/test-mail.mjs after building. The build generates page HTML, navigation metadata, robots.txt and the sitemap from scripts/seo.mjs. Publish dist/client only on static hosts.

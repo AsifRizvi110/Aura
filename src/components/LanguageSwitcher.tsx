@@ -43,12 +43,12 @@ export const LanguageSwitcher: React.FC<LanguageSwitcherProps> = ({
   return (
     <div
       ref={dropdownRef}
-      id="language-switcher-container"
+      data-language-switcher=""
       className={`relative inline-block text-left select-none ${className}`}
     >
       {/* Trigger Button */}
       <button
-        id="language-toggle-btn"
+        data-language-toggle=""
         type="button"
         onClick={() => setIsOpen(!isOpen)}
         className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-sm bg-[#141414] hover:bg-[#1C1C1C] border border-white/15 hover:border-amber-500/50 text-zinc-300 hover:text-white transition-all text-xs font-mono font-medium cursor-pointer shadow-sm"
@@ -73,8 +73,8 @@ export const LanguageSwitcher: React.FC<LanguageSwitcherProps> = ({
       {/* Sleek Floating Dropdown Menu */}
       {isOpen && (
         <div
-          id="language-dropdown-menu"
-          className="absolute right-0 mt-1.5 w-44 max-w-[85vw] rounded-sm bg-[#0E0E0E] border border-amber-500/30 shadow-[0_10px_30px_rgba(0,0,0,0.85)] py-1 z-[100] animate-in fade-in slide-in-from-top-2 duration-150"
+          data-language-menu=""
+          className="absolute end-0 mt-1.5 w-44 max-w-[85vw] rounded-sm bg-[#0E0E0E] border border-amber-500/30 shadow-[0_10px_30px_rgba(0,0,0,0.85)] py-1 z-[100] animate-in fade-in slide-in-from-top-2 duration-150"
           role="menu"
           aria-orientation="vertical"
           aria-label="Select language"
@@ -103,8 +103,8 @@ export const LanguageSwitcher: React.FC<LanguageSwitcherProps> = ({
                   <div className="flex items-center gap-2">
                     <span className="text-sm" aria-hidden="true">{lang.flag}</span>
                     <div className="flex flex-col">
-                      <span className="font-sans text-xs">{lang.nativeName}</span>
-                      <span className="text-[9px] font-mono text-zinc-500">{lang.label}</span>
+                      <span translate="no" className="font-sans text-xs">{lang.nativeName}</span>
+                      <span translate="no" className="text-[9px] font-mono text-zinc-500">{lang.label}</span>
                     </div>
                   </div>
 

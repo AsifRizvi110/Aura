@@ -50,7 +50,7 @@ const PartnerAvatar: React.FC<{ src: string; alt: string; initials: string }> = 
 export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenQuoteModal }) => {
   const handleNav = (page: PageId) => {
     onNavigate(page);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+
   };
 
   return (
@@ -61,7 +61,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenQuoteModal }) 
           <div className="lg:col-span-4 space-y-4">
             <AuraLogo size="md" showTagline={true} onClick={() => handleNav('home')} />
             <p className="text-xs text-zinc-400 leading-relaxed max-w-sm pt-2">
-              <strong className="text-white font-medium">Aura Global Industries</strong> is an international cap manufacturer & exporter located in Karachi, Pakistan. Specializing in private label headwear, bespoke embroidery, custom designs, and high-volume export manufacturing.
+              <strong className="text-white font-medium">Aura Global Industries</strong> manufactures custom caps in Karachi, Pakistan, and develops designs for leather jackets, bags, wallets and accessories. Contact us for samples and bulk inquiries.
             </p>
 
             <div className="flex items-center gap-3 pt-2">
@@ -208,7 +208,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenQuoteModal }) 
                 <button
                   id="footer-quote-btn"
                   onClick={onOpenQuoteModal}
-                  aria-label="Request a custom cap production quote"
+                  aria-label="Request a custom production quote"
                   className="w-full sleek-btn-primary py-2.5 px-4 rounded-sm flex items-center justify-center gap-2 cursor-pointer shadow-md"
                 >
                   <span>Request Custom Production</span>
@@ -227,6 +227,21 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenQuoteModal }) 
           </div>
         </div>
 
+        <nav aria-label="Buyer guides" className="flex gap-x-6 gap-y-3 flex-wrap text-xs text-zinc-300 mt-10">
+          <a href="/products/">Custom Caps</a>
+          <a href="/manufacturing/">Manufacturing</a>
+          <a href="/tactical-headwear/">Tactical Headwear</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/blog/">Blog</a>
+          <a href="/leather/">Leather collection</a>
+          <button className="text-[#d4af37]" onClick={()=>onNavigate('customizer')}>Design a cap in 3D</button>
+          <button className="text-[#d4af37]" onClick={()=>onNavigate('jacket')}>Design a jacket in 3D</button>
+          <a href="/sampling-ordering/">Sampling and ordering</a>
+          <a href="/shipping-export/">Shipping and export</a>
+          <a href="/blog/compare-wholesale-cap-quotes/">Compare cap quotes</a>
+          <a href="/blog/private-label-cap-order-brief/">Private-label order brief</a>
+        </nav>
         {/* Bottom Row */}
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] uppercase tracking-widest text-zinc-500 text-center sm:text-left">
           <p>© 2026 Aura Global Industries. All Rights Reserved.</p>

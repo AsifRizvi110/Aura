@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /partner
+Disallow: /inbox
 
 Sitemap: https://auraglobalindustries.com/sitemap.xml

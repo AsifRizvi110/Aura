@@ -1,3 +1,4 @@
+import {Locale,translate,loadLanguage} from '../i18n/locale'
 import React, { createContext, useContext, useState, useEffect } from 'react';
 
 export type LanguageCode = 'en' | 'ur' | 'ar' | 'es' | 'de';
@@ -20,22 +21,23 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
 
 export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
   en: {
+    'nav.jacket':'3D Jacket',
     // Nav
     'nav.home': 'Home',
-    'nav.products': 'Products',
+    'nav.products': 'Caps', 'nav.leather':'Leather',
     'nav.manufacturing': 'Manufacturing',
     'nav.about': 'About',
     'nav.contact': 'Contact',
     'nav.getQuote': 'Get a Quote',
     'nav.factoryLocation': 'Factory: Nazimabad, Karachi, Pakistan',
-    'nav.tagline': 'Cap Manufacturer & Exporter',
+    'nav.tagline': 'Headwear & Leather Design',
 
     // Hero
     'hero.badge': 'Karachi Factory Hub • Global Cap Manufacturer',
-    'hero.titleLine1': 'PREMIUM CAPS.',
-    'hero.titleLine2': 'GLOBAL QUALITY.',
-    'hero.description': 'Aura Global Industries is a professional cap manufacturer based in Karachi, Pakistan, delivering premium-quality caps with modern manufacturing, custom designs, quality fabrics and reliable production for local and international businesses.',
-    'hero.exploreBtn': 'Explore Collection',
+    'hero.titleLine1': 'PREMIUM MANUFACTURING.',
+    'hero.titleLine2': 'GLOBAL SUPPLY.',
+    'hero.description': 'Custom headwear and private-label manufacturing from Karachi, Pakistan. Explore leather jackets, bags, wallets and accessories. Create a 3D cap or jacket design and request a quote.',
+    'hero.exploreBtn': 'Explore Caps',
     'hero.factoryBtn': 'Our Factory',
     'hero.quoteBtn': 'Get a Quote',
     'hero.metricWorkflow': 'Workflow',
@@ -57,7 +59,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'quote.phone': 'Phone / WhatsApp',
     'quote.company': 'Company / Brand Name',
     'quote.productType': 'Product Category',
-    'quote.quantity': 'Estimated Quantity (MOQ: 100 pcs)',
+    'quote.quantity': 'Estimated Quantity',
     'quote.notes': 'Custom Specifications / Embroidery Requirements',
     'quote.submit': 'Submit Quote Request',
 
@@ -69,9 +71,10 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'wa.startChat': 'Start WhatsApp Chat'
   },
   ur: {
+    'nav.leather':'چمڑے کی مصنوعات',
     // Nav
     'nav.home': 'ہوم',
-    'nav.products': 'پروڈکٹس',
+    'nav.products': 'کیپس',
     'nav.manufacturing': 'مینوفیکچرنگ',
     'nav.about': 'ہمارے بارے میں',
     'nav.contact': 'رابطہ',
@@ -106,7 +109,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'quote.phone': 'فون / واٹس ایپ نمبر',
     'quote.company': 'کمپنی / برانڈ کا نام',
     'quote.productType': 'پروڈکٹ کیٹگری',
-    'quote.quantity': 'تعداد (کم از کم MOQ: 100 پیسز)',
+    'quote.quantity': 'تعداد',
     'quote.notes': 'کسٹم کڑھائی اور برانڈنگ تفصیلات',
     'quote.submit': 'کوٹیشن جمع کروائیں',
 
@@ -118,9 +121,11 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'wa.startChat': 'واٹس ایپ پر بات کریں'
   },
   ar: {
+    'nav.leather':'الجلود',
+    'nav.jacket':'سترة ثلاثية الأبعاد','nav.cap':'قبعة ثلاثية الأبعاد',
     // Nav
     'nav.home': 'الرئيسية',
-    'nav.products': 'المنتجات',
+    'nav.products': 'قبعات',
     'nav.manufacturing': 'التصنيع',
     'nav.about': 'من نحن',
     'nav.contact': 'اتصل بنا',
@@ -155,7 +160,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'quote.phone': 'الهاتف / واتساب',
     'quote.company': 'اسم الشركة / العلامة التجارية',
     'quote.productType': 'فئة المنتج',
-    'quote.quantity': 'الكمية المقدرة (الحد الأدنى: 100 قطعة)',
+    'quote.quantity': 'الكمية المقدرة',
     'quote.notes': 'المواصفات وتطريز الشعار المطلوب',
     'quote.submit': 'إرسال طلب السعر',
 
@@ -167,9 +172,10 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'wa.startChat': 'بدء المحادثة عبر واتساب'
   },
   es: {
+    'nav.leather':'Cuero',
     // Nav
     'nav.home': 'Inicio',
-    'nav.products': 'Productos',
+    'nav.products': 'Gorras',
     'nav.manufacturing': 'Fabricación',
     'nav.about': 'Nosotros',
     'nav.contact': 'Contacto',
@@ -204,7 +210,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'quote.phone': 'Teléfono / WhatsApp',
     'quote.company': 'Empresa / Marca',
     'quote.productType': 'Categoría de Producto',
-    'quote.quantity': 'Cantidad Estimada (MOQ: 100 uds)',
+    'quote.quantity': 'Cantidad Estimada',
     'quote.notes': 'Especificaciones y Bordados',
     'quote.submit': 'Enviar Solicitud',
 
@@ -216,9 +222,11 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'wa.startChat': 'Iniciar Chat en WhatsApp'
   },
   de: {
+    'nav.leather':'Leder',
+    'nav.jacket':'3D-Jacke','nav.cap':'3D-Cap',
     // Nav
     'nav.home': 'Startseite',
-    'nav.products': 'Produkte',
+    'nav.products': 'Caps',
     'nav.manufacturing': 'Fertigung',
     'nav.about': 'Über uns',
     'nav.contact': 'Kontakt',
@@ -253,7 +261,7 @@ export const TRANSLATIONS: Record<LanguageCode, Record<string, string>> = {
     'quote.phone': 'Telefon / WhatsApp',
     'quote.company': 'Unternehmen / Marke',
     'quote.productType': 'Produktkategorie',
-    'quote.quantity': 'Geschätzte Menge (Mindestbestellmenge: 100 Stk.)',
+    'quote.quantity': 'Geschätzte Menge',
     'quote.notes': 'Spezifikationen & Stickanforderungen',
     'quote.submit': 'Angebotsanfrage absenden',
 
@@ -280,7 +288,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const [currentLanguage, setCurrentLanguage] = useState<LanguageCode>(() => {
     if (typeof window !== 'undefined') {
       const saved = localStorage.getItem('aura_lang') as LanguageCode;
-      if (saved && TRANSLATIONS[saved]) return saved;
+      if (saved && SUPPORTED_LANGUAGES.some(l=>l.code===saved)) return saved;
     }
     return 'en';
   });
@@ -288,8 +296,18 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const currentLanguageOption = SUPPORTED_LANGUAGES.find((l) => l.code === currentLanguage) || SUPPORTED_LANGUAGES[0];
   const isRTL = currentLanguageOption.dir === 'rtl';
 
-  const setLanguage = (code: LanguageCode) => {
+
+  React.useLayoutEffect(()=>{
+    document.documentElement.lang=currentLanguage
+    document.documentElement.dir=isRTL?'rtl':'ltr'
+
+  },[currentLanguage,isRTL])
+  const request=React.useRef(0)
+  const setLanguage = async (code: LanguageCode) => {
     if (TRANSLATIONS[code]) {
+      const id=++request.current
+      try {await loadLanguage(code)}catch{return}
+      if(id!==request.current)return
       setCurrentLanguage(code);
       if (typeof window !== 'undefined') {
         localStorage.setItem('aura_lang', code);
@@ -311,7 +329,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   return (
     <LanguageContext.Provider value={{ currentLanguage, currentLanguageOption, setLanguage, t, isRTL }}>
-      {children}
+      <Locale.Provider value={currentLanguage}>{children}</Locale.Provider>
     </LanguageContext.Provider>
   );
 };

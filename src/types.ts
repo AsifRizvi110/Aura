@@ -1,4 +1,4 @@
-export type PageId = 'home' | 'products' | 'tactical' | 'manufacturing' | 'about' | 'contact' | 'customizer' | 'blog';
+export type PageId = 'sampling-ordering'|'shipping-export'|'leather' | 'jacket' | 'home' | 'products' | 'tactical' | 'manufacturing' | 'about' | 'contact' | 'customizer' | 'blog';
 
 export interface ProductItem {
   id: string;

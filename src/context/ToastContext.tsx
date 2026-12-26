@@ -53,9 +53,7 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       ? `Quote Submitted: ${details.product}`
       : 'Quote Request Successfully Dispatched';
       
-    const message = details?.name
-      ? `Thank you ${details.name}! Our manufacturing team in Nazimabad, Karachi has received your inquiry.`
-      : 'Thank you! Our factory export management team has received your quote request and will reply shortly.';
+    const message = 'Thank you! Our factory export management team has received your quote request and will reply shortly.';
 
     showToast({
       title,

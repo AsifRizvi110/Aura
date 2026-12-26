@@ -1,3 +1,4 @@
+import {useCopy} from '../i18n/locale'
 import React, { useState } from 'react';
 import { ProductItem } from '../types';
 import { PRODUCTS_CATALOG } from '../data/companyData';
@@ -22,6 +23,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
   onOpenQuoteModal,
   onSelectProductModal
 }) => {
+  const localize = useCopy();
   const [selectedCategory, setSelectedCategory] = useState<string>(initialCategoryFilter);
   const [searchQuery, setSearchQuery] = useState<string>('');
 
@@ -45,42 +47,17 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
       (selectedCategory === 'custom' && (item.categorySlug === 'custom' || item.categorySlug === 'embroidered' || item.categorySlug === 'printed'));
 
     const matchesSearch =
-      item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.material.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.category.toLowerCase().includes(searchQuery.toLowerCase());
+      (item.name+" "+localize(item.name)).toLowerCase().includes(searchQuery.toLowerCase()) ||
+      (item.material+" "+localize(item.material)).toLowerCase().includes(searchQuery.toLowerCase()) ||
+      (item.description+" "+localize(item.description)).toLowerCase().includes(searchQuery.toLowerCase()) ||
+      (item.category+" "+localize(item.category)).toLowerCase().includes(searchQuery.toLowerCase());
 
     return matchesCategory && matchesSearch;
   });
 
-  // SEO: ItemList/Product structured data for the full catalog (not the
-  // filtered view) so search engines always see the complete product range.
-  const productListSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    itemListElement: PRODUCTS_CATALOG.map((item, idx) => ({
-      '@type': 'ListItem',
-      position: idx + 1,
-      item: {
-        '@type': 'Product',
-        name: item.name,
-        description: item.description,
-        image: item.imageUrl,
-        category: item.category,
-        brand: {
-          '@type': 'Organization',
-          name: 'Aura Global Industries'
-        }
-      }
-    }))
-  };
-
   return (
     <div id="products-page-root" className="pt-28 sm:pt-36 pb-20 space-y-10">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productListSchema) }}
-      />
+
 
       {/* Page Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
@@ -91,7 +68,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
 
         {/* Required Heading */}
         <h1 className="font-heading text-3xl sm:text-5xl font-extrabold text-white uppercase tracking-tight">
-          Our Products
+          Headwear & Caps
         </h1>
 
         {/* Required Subtitle */}
@@ -99,6 +76,8 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
           Explore our range of professionally manufactured caps and customized headwear.
         </p>
 
+        <div className="text-sm text-[#e0bd62]">Minimum order 500 pieces · <a href="/manufacturing/#caps" className="underline">Cap manufacturing</a> · <button onClick={()=>onOpenQuoteModal('Cap sample inquiry')} className="cursor-pointer underline">Inquire about a sample</button></div>
+        <a href="/leather/" className="inline-block text-[#e2bd54] underline underline-offset-4">Explore the leather collection</a>
         {/* OEM Customization Notice */}
         <div className="max-w-xl mx-auto p-3 rounded-sm bg-[#0F0F0F] border border-white/10 text-xs text-zinc-400 flex items-center justify-center gap-2">
           <Info className="w-4 h-4 text-[#D4AF37] shrink-0" />

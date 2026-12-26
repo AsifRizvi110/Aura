@@ -1,7 +1,10 @@
+import {MarketLinks} from '../components/MarketLinks'
+import {CollectionsHero} from '../components/CollectionsHero';
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { PageId, ProductItem } from '../types';
-import { CapCustomizer } from '../components/CapCustomizer';
+const JacketCustomizer=React.lazy(()=>import('../components/JacketCustomizer').then(m=>({default:m.JacketCustomizer})))
+const CapCustomizer=React.lazy(()=>import('../components/CapCustomizer').then(m=>({default:m.CapCustomizer})))
 import {
   PRODUCT_CATEGORIES,
   FABRIC_MATERIALS,
@@ -25,7 +28,8 @@ import {
 
 interface HomePageProps {
   onNavigate: (page: PageId) => void;
-  onOpenQuoteModal: (preselectedProduct?: string) => void;
+  studio:string;openStudio:(kind:string)=>void;
+  onOpenQuoteModal: (preselectedProduct?: string,details?:string) => void;
   onSelectCategoryFilter: (categorySlug: string) => void;
   onSelectProductModal: (product: ProductItem) => void;
 }
@@ -33,44 +37,52 @@ interface HomePageProps {
 export const HomePage: React.FC<HomePageProps> = ({
   onNavigate,
   onOpenQuoteModal,
-  onSelectCategoryFilter
+  onSelectCategoryFilter,studio,openStudio
 }) => {
   const { t } = useLanguage();
   const [activeMaterialTab, setActiveMaterialTab] = useState<string>('fab-1');
 
+  const stage=React.useRef<HTMLElement>(null)
+  const [showStudio,setShowStudio]=useState(()=>['#jacket','#cap'].includes(location.hash))
+  React.useEffect(()=>{
+    if(showStudio||!stage.current)return
+    if(!('IntersectionObserver' in window)){setShowStudio(true);return}
+    const observer=new IntersectionObserver(([entry])=>{
+      if(entry.isIntersecting){setShowStudio(true);observer.disconnect()}
+    },{rootMargin:'120px'})
+    observer.observe(stage.current)
+    return ()=>observer.disconnect()
+  },[showStudio])
+  const [visited,setVisited]=useState<string[]>([studio])
+  React.useEffect(()=>{setVisited(old=>old.includes(studio)?old:[...old,studio])},[studio])
   const selectedMaterial = FABRIC_MATERIALS.find(m => m.id === activeMaterialTab) || FABRIC_MATERIALS[0];
 
   return (
-    <div id="home-page-root" className="space-y-20 sm:space-y-28 pb-16">
-      {/* SEO: primary Organization + WebSite structured data for the homepage.
-          This is the main page search engines should treat as the entity's
-          canonical identity, so the richest schema belongs here. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'ClothingStore',
-            name: 'Aura Global Industries',
-            description:
-              'Aura Global Industries is a professional cap manufacturer based in Karachi, Pakistan, delivering premium-quality caps with modern manufacturing, custom designs, quality fabrics and reliable production for local and international businesses.',
-            image: '/images/map.jpg',
-            email: 'auraglobalindustries@gmail.com',
-            address: {
-              '@type': 'PostalAddress',
-              addressLocality: 'Nazimabad, Karachi',
-              addressCountry: 'PK'
-            },
-            areaServed: 'Worldwide',
-            openingHours: 'Mo-Sa 09:00-19:00'
-          })
-        }}
-      />      {/* ========================================================================= */}
+    <div id="home-page-root" className="space-y-16 pb-16">
+
+            {/* ========================================================================= */}
+      <CollectionsHero sample={leather=>onOpenQuoteModal(leather?'Custom leather project':'Custom Production Batch','Sample inquiry — Please share sample costs and lead time.')} studio={openStudio}/>
+          {/* =========================================================
+    360° CAP CUSTOMIZER
+    HERO KE BAAD
+========================================================= */}
+<section
+  ref={stage} id="cap-customizer-section" style={{scrollMarginTop:115}}
+  className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+>
+  <div className="flex gap-2 justify-center pt-3">
+  {['cap','jacket'].map(kind=><button key={kind} aria-pressed={studio===kind} onClick={()=>{setShowStudio(true);openStudio(kind)}} className="rounded-full px-6 py-3 text-xs uppercase tracking-wider font-bold border border-white/20 aria-pressed:bg-[#d4af37] aria-pressed:text-black">{kind==='cap'?'3D '+t('nav.products','Caps'):'3D '+t('nav.leather','Leather')}</button>)}
+  </div>
+  {showStudio?<>
+  <React.Suspense fallback={<div className="h-80" aria-busy="true"/>}><div hidden={studio!=='jacket'}>{(studio==='jacket'||visited.includes('jacket'))&&<JacketCustomizer quote={onOpenQuoteModal}/>}</div></React.Suspense>
+  <React.Suspense fallback={<div className="h-80" aria-busy="true"/>}><div hidden={studio!=='cap'}>{(studio==='cap'||visited.includes('cap'))&&<CapCustomizer quote={onOpenQuoteModal} />}</div></React.Suspense>
+  </>:<div className="h-80" aria-busy="true"/>}
+</section>
       {/* 1. HERO SECTION - SLEEK INTERFACE THEME */}
       {/* ========================================================================= */}
       <section
-        id="hero-section"
-        className="relative pt-28 sm:pt-36 pb-16 lg:pb-20 overflow-hidden bg-sleek-grid border-b border-white/10"
+        id="factory-intro"
+        className="relative pt-10 pb-16 lg:pb-20 overflow-hidden bg-sleek-grid border-b border-white/10"
       >
         {/* Sleek subtle ambient illumination */}
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] sm:w-[800px] h-[400px] bg-gradient-to-b from-[#D4AF37]/10 via-transparent to-transparent blur-3xl pointer-events-none -z-10" />
@@ -79,36 +91,11 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             {/* Left Content Column */}
             <div className="lg:col-span-7 flex flex-col justify-center space-y-6 text-left relative z-10 py-4">
-              {/* Technical Cert / Export Badge */}
-              <div className="inline-flex items-center gap-2 px-3 py-1 border border-[#D4AF37]/30 text-[#D4AF37] text-[10px] uppercase tracking-[0.3em] font-semibold w-fit rounded-sm bg-[#0F0F0F]">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] animate-pulse" />
-                <span>{t('hero.badge', 'Karachi Factory Hub • Global Cap Manufacturer')}</span>
-              </div>
-
-              {/* High-Impact Sleek Headline */}
-              <h1 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-[0.95] tracking-tighter uppercase">
-                {t('hero.titleLine1', 'PREMIUM CAPS.')}<br />
-                <span className="text-[#D4AF37]">{t('hero.titleLine2', 'GLOBAL QUALITY.')}</span>
-              </h1>
-
-              {/* Exact Supporting Text */}
-              <p className="text-base sm:text-lg text-zinc-400 max-w-xl leading-relaxed font-normal">
-                {t('hero.description', 'Aura Global Industries is a professional cap manufacturer based in Karachi, Pakistan, delivering premium-quality caps with modern manufacturing, custom designs, quality fabrics and reliable production for local and international businesses.')}
-              </p>
-
-              {/* Action Buttons */}
-              <div className="pt-2 flex flex-wrap items-center gap-4">
-                <button
-                  id="hero-explore-products-btn"
-                  onClick={() => onNavigate('products')}
-                  className="sleek-btn-primary px-8 py-4 rounded-sm flex items-center justify-center gap-2 cursor-pointer font-bold text-xs uppercase tracking-wider"
-                >
-                  <span>{t('hero.exploreBtn', 'Explore Collection')}</span>
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-
-                <button
-                  id="hero-factory-btn"
+              <h2 className="font-heading text-4xl font-bold">Private-label production in Karachi</h2>
+              <p className="text-zinc-300 leading-relaxed">Our team in Nazimabad makes custom headwear for brands and wholesalers. Choose a cap shape, fabric and logo treatment, then request a sample before placing a bulk order.</p>
+              <p className="text-zinc-300 leading-relaxed">For leather projects, send a reference style, dimensions, preferred finish and order quantity. We’ll confirm materials, sampling and production availability for your design.</p>
+              <div className="flex flex-wrap gap-3">
+                <button id="hero-factory-btn"
                   onClick={() => onNavigate('manufacturing')}
                   className="sleek-btn-outline px-8 py-4 rounded-sm flex items-center justify-center gap-2 cursor-pointer font-bold text-xs uppercase tracking-wider"
                 >
@@ -180,7 +167,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <span className="text-[10px] font-mono text-[#D4AF37]">PK-KHI</span>
                   </div>
                   <p className="text-xs text-zinc-400">Nazimabad, Karachi, Pakistan</p>
-                  
+
                   {/* Visual Factory Preview Frame */}
                   <div className="w-full h-28 bg-[#1A1A1A] rounded-sm overflow-hidden border border-white/10 relative group">
                     <img
@@ -215,29 +202,8 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
           </div>
 
-          {/* Mandatory Short Company Introduction */}
-          <div className="mt-12 p-6 rounded-sm bg-[#0F0F0F] border border-white/10 text-center">
-            <p className="font-heading text-base sm:text-xl text-zinc-200 font-semibold tracking-tight">
-              “We manufacture caps that combine quality materials, modern design and professional craftsmanship.”
-            </p>
-            <p className="text-[11px] text-[#D4AF37] uppercase tracking-[0.25em] mt-2 font-mono">
-              Aura Global Industries • Nazimabad, Karachi, Pakistan
-            </p>
-          </div>
         </div>
       </section>
-
-
-          {/* =========================================================
-    360° CAP CUSTOMIZER
-    HERO KE BAAD
-========================================================= */}
-<section
-  id="cap-customizer-section"
-  className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
->
-  <CapCustomizer />
-</section>
 
       {/* ========================================================================= */}
       {/* 2. PRODUCT QUALITY SECTION */}
@@ -442,7 +408,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">
                     <span className="text-[10px] font-mono font-bold text-[#D4AF37] px-2 py-0.5 rounded-sm bg-[#D4AF37]/10 border border-[#D4AF37]/30">
-                      STAGE 0{step.stepNumber}
+                      STAGE {String(step.stepNumber).padStart(2,"0")}
                     </span>
                   </div>
 
@@ -539,7 +505,6 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <button
                   onClick={() => {
                     onSelectCategoryFilter(cat.slug);
-                    onNavigate('products');
                   }}
                   className="w-full py-2 px-3 rounded-sm bg-[#141414] hover:bg-[#D4AF37] text-zinc-300 hover:text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all cursor-pointer"
                 >
@@ -612,6 +577,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
         </div>
       </section>
+      <div className="max-w-7xl mx-auto px-6"><MarketLinks/></div>
     </div>
   );
 };

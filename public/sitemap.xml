@@ -1,27 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://auraglobalindustries.com/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://auraglobalindustries.com/about/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://auraglobalindustries.com/blog/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://auraglobalindustries.com/contact/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+<url><loc>https://auraglobalindustries.com/</loc></url>
+<url><loc>https://auraglobalindustries.com/products/</loc></url>
+<url><loc>https://auraglobalindustries.com/leather/</loc></url>
+<url><loc>https://auraglobalindustries.com/tactical-headwear/</loc></url>
+<url><loc>https://auraglobalindustries.com/manufacturing/</loc></url>
+<url><loc>https://auraglobalindustries.com/about/</loc></url>
+<url><loc>https://auraglobalindustries.com/contact/</loc></url>
+<url><loc>https://auraglobalindustries.com/sampling-ordering/</loc></url>
+<url><loc>https://auraglobalindustries.com/shipping-export/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/leather-bag-sample/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/cap-closure-guide/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/leather-logo-sample/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/five-six-panel-caps/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/leather-jacket-fit/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/cap-colour-approval/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/bulk-cap-packing/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/choosing-cap-fabric/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/embroidery-vs-printing/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/from-sample-to-bulk/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/what-makes-a-well-made-cap/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/custom-caps-usa/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/private-label-canada/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/wholesale-leather-europe/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/compare-wholesale-cap-quotes/</loc></url>
+<url><loc>https://auraglobalindustries.com/blog/private-label-cap-order-brief/</loc></url>
 </urlset>

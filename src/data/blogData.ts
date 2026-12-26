@@ -1,3 +1,4 @@
+import buyerGuides from './buyerGuides.json';
 export interface BlogSection {
   heading: string;
   paragraphs: string[];
@@ -9,14 +10,15 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   date: string; // YYYY-MM-DD
+  image?: string;
   readTime: string;
   sections: BlogSection[];
 }
 
-export const BLOG_CATEGORIES = ['All', 'Fabrics', 'Customization', 'Manufacturing', 'Sourcing'];
+export const BLOG_CATEGORIES = ['All', 'Caps', 'Leather', 'Fabrics', 'Customization', 'Manufacturing', 'Sourcing'];
 
-// NOTE: These are sample posts. Replace titles, dates and text with your own articles.
 export const BLOG_POSTS: BlogPost[] = [
+  ...buyerGuides,
   {
     id: 'choosing-cap-fabric',
     title: 'Cotton Twill, Polyester or Nylon: Choosing the Right Cap Fabric',

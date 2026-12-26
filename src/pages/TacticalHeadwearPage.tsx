@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import {useCopy} from '../i18n/locale'
+import React, { useState } from 'react';
 import {
   Shield,
   Crosshair,
@@ -40,7 +41,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'Front loop velcro panel (3x2 inch) designed for unit morale patches with rear name-tape loop and no-button crown for ear-pro compatibility.',
     material: 'Ripstop Cotton / Poly Blend (50/50)',
     closure: 'Hook & Loop Tactical Strap',
-    imageUrl: '/images/Tactical 01.jpeg',
+    imageUrl: '/images/Tactical 01.jpeg.webp',
     features: ['Front/Rear Loop Velcro', 'Anti-Glare Under-Visor', 'No-Button Headset Crown']
   },
   {
@@ -52,7 +53,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: '360-degree wide protective brim with foliage loops, screen brass ventilation eyelets, and adjustable retention paracord strap.',
     material: 'Heavy-Duty Mil-Spec Ripstop',
     closure: 'Adjustable Chin Strap w/ Cord Lock',
-    imageUrl: '/images/Tactical 02.jpeg',
+    imageUrl: '/images/Tactical 02.jpeg.webp',
     features: ['Foliage Webbing Loops', 'Brass Vented Eyelets', 'Full Weather Shield']
   },
   {
@@ -64,7 +65,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'High-endurance operator cap featuring precision laser-cut hexagon perforations for maximum thermal airflow during high-intensity operations.',
     material: '4-Way Stretch Performance Nylon',
     closure: 'Rubberized Elastic Pull Strap',
-    imageUrl: '/images/Tactical 03.jpeg',
+    imageUrl: '/images/Tactical 03.jpeg.webp',
     features: ['Laser-Cut Hex Airflow', 'Subdued PVC Compatibility', 'Moisture-Wicking Headband']
   },
 
@@ -78,7 +79,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'High-structure formal drill cap tailored with heavy buckram, reinforced peak, golden metallic badge mounting loop, and brass side ventilation eyelets.',
     material: 'Superfine Wool Blend / Heavy Cotton Twill',
     closure: 'Classic Brass Buckle with Fabric Tuck-in',
-    imageUrl: '/images/Tactical 04.jpeg',
+    imageUrl: '/images/Tactical 04.jpeg.webp',
     features: ['Metal Badge Reinforcement', 'Heavy Drill Buckram', 'Cadet Regimental Colorway']
   },
   {
@@ -90,7 +91,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'Customized regimental house cap for cadets featuring precision high-density embroidered college insignia, piped peak lines, and sweat-resistant interior lining.',
     material: '100% Export-Grade Cotton Chino Twill',
     closure: 'Velcro Strap with Custom Cadet Serial Tag',
-    imageUrl: '/images/Tactical 05.jpeg',
+    imageUrl: '/images/Tactical 05.jpeg.webp',
     features: ['Custom House Colors', '3D Metallic Thread Crest', 'Inside Cadre Name Label']
   },
 
@@ -104,7 +105,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'Smart uniform guard cap designed for residential watchmen and gated housing societies. Features crisp embroidered security logo, sweatband, and sun-protective visor.',
     material: 'Durable Poly-Cotton Drill Fabric',
     closure: 'Adjustable Velcro Back Strap',
-    imageUrl: '/images/Tactical 066.png',
+    imageUrl: '/images/Tactical 066.png.webp',
     features: ['Residential Security Crest', 'All-Day Outdoor Breathability', 'Fade-Proof Sunlight Fabric']
   },
 
@@ -118,7 +119,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'Durable uniform cap featuring front gold or silver bullion badge embroidery, silver reflective visor sandwich piping for night visibility, and fade-resistant fabric.',
     material: 'Heavy-Duty Twill (Dacron/Cotton Blend)',
     closure: 'Adjustable Hook & Loop Closure',
-    imageUrl: '/images/Tactical 06.png',
+    imageUrl: '/images/Tactical 06.png.webp',
     features: ['Reflective Night Piping', 'Fade-Resistant Sun Dye', 'High-Density Security Crest']
   },
   {
@@ -130,7 +131,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'Sleek all-black low-profile tactical cap with subdued tonal 3D logo embroidery, internal comfort sweatband, and anti-glare peak for bodyguards.',
     material: 'Water-Repellent Poly-Cotton Twill',
     closure: 'Metal Embossed Clamp Strap',
-    imageUrl: '/images/Tactical 01.jpeg',
+    imageUrl: '/images/Tactical 01.jpeg.webp',
     features: ['Low-Profile Stealth Black', 'Water-Repellent Finish', 'Anti-Glare Under-Peak']
   },
   {
@@ -142,7 +143,7 @@ const TACTICAL_CATALOG: TacticalItem[] = [
     description: 'High-visibility safety accents combined with tactical black/navy structure, built to withstand extreme sun, moisture, and continuous shifts.',
     material: 'Ballistic Breathable Mesh + Heavy Twill',
     closure: 'Reinforced Snapback Closure',
-    imageUrl: '/images/Tactical 08.jpg',
+    imageUrl: '/images/Tactical 08.jpg.webp',
     features: ['Hi-Vis Safety Trim', 'Breathable Rear Mesh', 'Reinforced Front Panels']
   }
 ];
@@ -152,73 +153,12 @@ interface TacticalHeadwearPageProps {
 }
 
 export const TacticalHeadwearPage: React.FC<TacticalHeadwearPageProps> = ({ onOpenQuoteModal }) => {
+  const localize = useCopy();
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [activeModalItem, setActiveModalItem] = useState<TacticalItem | null>(null);
 
   // =========================================================
-  // AUTOMATIC SEO META, CANONICAL & JSON-LD SCHEMA INJECTION
-  // =========================================================
-  useEffect(() => {
-    // 1. Dynamic Page Title
-    const originalTitle = document.title;
-    document.title = 'Tactical, Military & Security Guard Caps Manufacturer | Aura Global Industries';
-
-    // 2. Dynamic Meta Description
-    let metaDesc = document.querySelector('meta[name="description"]');
-    const originalDesc = metaDesc ? metaDesc.getAttribute('content') : '';
-    if (metaDesc) {
-      metaDesc.setAttribute(
-        'content',
-        'Bulk manufacturer & exporter of tactical caps, military boonie hats, cadet college drill caps, and private security guard headwear in Karachi, Pakistan.'
-      );
-    }
-
-    // 3. Canonical URL Tag
-    let canonical = document.querySelector("link[rel='canonical']") as HTMLLinkElement | null;
-    let createdCanonical = false;
-    if (!canonical) {
-      canonical = document.createElement('link');
-      canonical.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonical);
-      createdCanonical = true;
-    }
-    canonical.setAttribute('href', window.location.href);
-
-    // 4. Structured JSON-LD Schema
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.id = 'tactical-schema-jsonld';
-    script.innerHTML = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'OfferCatalog',
-      name: 'Tactical, Military & Uniform Headwear Catalog',
-      itemListElement: TACTICAL_CATALOG.map((item, index) => ({
-        '@type': 'Offer',
-        position: index + 1,
-        itemOffered: {
-          '@type': 'Product',
-          name: item.name,
-          category: item.category,
-          description: item.description,
-          image: `https://auraglobalindustries.com${item.imageUrl}`,
-          material: item.material
-        }
-      }))
-    });
-    document.head.appendChild(script);
-
-    return () => {
-      document.title = originalTitle;
-      if (metaDesc && originalDesc) metaDesc.setAttribute('content', originalDesc);
-      const existingScript = document.getElementById('tactical-schema-jsonld');
-      if (existingScript) existingScript.remove();
-      if (createdCanonical && canonical) {
-        canonical.remove();
-      }
-    };
-  }, []);
-
   const filterTabs = [
     { label: 'All Tactical & Uniform', value: 'all' },
     { label: 'Military & Army', value: 'military' },
@@ -230,10 +170,10 @@ export const TacticalHeadwearPage: React.FC<TacticalHeadwearPageProps> = ({ onOp
   const filteredItems = TACTICAL_CATALOG.filter((item) => {
     const matchesCategory = selectedCategory === 'all' || item.categorySlug === selectedCategory;
     const matchesSearch =
-      item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.targetSector.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.material.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.description.toLowerCase().includes(searchQuery.toLowerCase());
+      (item.name+" "+localize(item.name)).toLowerCase().includes(searchQuery.toLowerCase()) ||
+      (item.targetSector+" "+localize(item.targetSector)).toLowerCase().includes(searchQuery.toLowerCase()) ||
+      (item.material+" "+localize(item.material)).toLowerCase().includes(searchQuery.toLowerCase()) ||
+      (item.description+" "+localize(item.description)).toLowerCase().includes(searchQuery.toLowerCase());
     return matchesCategory && matchesSearch;
   });
 
@@ -304,7 +244,7 @@ export const TacticalHeadwearPage: React.FC<TacticalHeadwearPageProps> = ({ onOp
 
         <div className="flex items-center justify-between text-xs text-zinc-500 px-2 font-mono">
           <span>SHOWING <strong className="text-white">{filteredItems.length}</strong> MIL-SPEC & UNIFORM DESIGNS</span>
-          <span className="text-[#D4AF37]">CUSTOM CONTRACT MANUFACTURING (MOQ: 300 PCS)</span>
+          <span className="text-[#D4AF37]">CUSTOM CONTRACT MANUFACTURING (MOQ: 500 PCS)</span>
         </div>
 
         {/* 3. PRODUCT CARDS GRID */}
@@ -313,8 +253,6 @@ export const TacticalHeadwearPage: React.FC<TacticalHeadwearPageProps> = ({ onOp
             <article
               key={item.id}
               className="rounded-sm bg-[#0F0F0F] border border-white/10 hover:border-[#D4AF37]/50 transition-all group flex flex-col justify-between overflow-hidden shadow-xl"
-              itemScope
-              itemType="https://schema.org/Product"
             >
               <div>
                 {/* Optimized Picture Container */}
@@ -326,7 +264,7 @@ export const TacticalHeadwearPage: React.FC<TacticalHeadwearPageProps> = ({ onOp
                     decoding="async"
                     width={800}
                     height={600}
-                    itemProp="image"
+
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 will-change-transform"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent opacity-90 pointer-events-none" />
@@ -352,10 +290,10 @@ export const TacticalHeadwearPage: React.FC<TacticalHeadwearPageProps> = ({ onOp
 
                 <div className="p-5 space-y-3">
                   <div>
-                    <h2 itemProp="name" className="font-heading text-base font-bold text-white uppercase tracking-wider group-hover:text-[#D4AF37] transition-colors">
+                    <h2  className="font-heading text-base font-bold text-white uppercase tracking-wider group-hover:text-[#D4AF37] transition-colors">
                       {item.name}
                     </h2>
-                    <p itemProp="description" className="text-xs text-zinc-400 leading-relaxed line-clamp-2 mt-1">
+                    <p  className="text-xs text-zinc-400 leading-relaxed line-clamp-2 mt-1">
                       {item.description}
                     </p>
                   </div>
