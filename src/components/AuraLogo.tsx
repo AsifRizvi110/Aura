@@ -35,10 +35,20 @@ export const AuraLogo: React.FC<AuraLogoProps> = ({
     timer.current=null
   }
   React.useEffect(()=>cancelClick,[])
+  React.useEffect(()=>{
+    if(import.meta.env.VITE_STATIC_PAGES!=='true' && interactive && location.hash==='#owner-login'){
+      history.replaceState(history.state,'',location.pathname+location.search)
+      setLogin(true)
+    }
+  },[interactive])
   function activate(){
     if(!interactive){ onClick?.();return }
     if(timer.current!==null){
       cancelClick()
+      if(import.meta.env.VITE_STATIC_PAGES==='true'){
+        window.location.assign('https://aura-global-industries-preview-ag26.auraglobal-i-0150.chatgpt.site/#owner-login')
+        return
+      }
       setLogin(true)
       return
     }

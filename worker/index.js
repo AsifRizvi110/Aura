@@ -30,10 +30,25 @@ async function inbox(request,db,url){
   <nav>${page>1?'<a href="?page='+(page-1)+'">Newer</a>':''}${results.length>25?'<a href="?page='+(page+1)+'">Older</a>':''}</nav></html>`)
 }
 
-async function receive(request,db,url,env,ctx){
-  if(request.method!=='POST')return json({error:'POST required'},405)
+// Only the public inquiry endpoint accepts requests from the storefront.
+const storefronts=new Set(['https://auraglobalindustries.com','https://www.auraglobalindustries.com'])
+async function submitFromStorefront(request,env,url,ctx){
   const origin=request.headers.get('origin')
-  if((origin && origin!==url.origin) || request.headers.get('sec-fetch-site')==='cross-site')return json({error:'Invalid origin'},403)
+  const external=storefronts.has(origin) && origin!==url.origin
+  if(!external && ((origin && origin!==url.origin)||request.headers.get('sec-fetch-site')==='cross-site'))
+    return json({error:'Invalid origin'},403)
+  const cors=external?{'Access-Control-Allow-Origin':origin,'Vary':'Origin'}:{}
+  if(external && request.method==='OPTIONS'){
+    if(request.headers.get('Access-Control-Request-Method')!=='POST')return json({error:'POST required'},405)
+    return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'POST',
+      'Access-Control-Allow-Headers':'Content-Type','Access-Control-Max-Age':'600'}})
+  }
+  const response=await receive(request,env.DB,env,ctx).catch(()=>json({error:'Inbox unavailable'},503))
+  for(const [k,v] of Object.entries(cors))response.headers.set(k,v)
+  return response
+}
+async function receive(request,db,env,ctx){
+  if(request.method!=='POST')return json({error:'POST required'},405)
   if(!/^application\/json\b/i.test(request.headers.get('content-type')||''))return json({error:'JSON required'},415)
   if(Number(request.headers.get('content-length'))>65536)return json({error:'Request too long'},413)
   const body=await request.json().catch(()=>null)
@@ -60,7 +75,7 @@ export default {
  async fetch(request,env,ctx){
   const url=new URL(request.url)
   try{
-    if(url.pathname==='/api/inquiries')return await receive(request,env.DB,url,env,ctx)
+    if(url.pathname==='/api/inquiries')return await submitFromStorefront(request,env,url,ctx)
     if(/^\/(admin|inbox|partner)\/?$/.test(url.pathname)){
       const identity={}
       const gate=await partnerGate(request,env.DB,url,identity)

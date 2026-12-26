@@ -21,10 +21,23 @@ const send=(body,origin=base)=>worker.fetch(new Request(base+'/api/inquiries',{m
 const sample={id:crypto.randomUUID(),name:'Buyer <script>',email:'buyer@example.org',phone:'5550100',category:'General Contact Inquiry',customization:'-',quantity:'-',message:'Test only <script>alert(0)</script>'}
 assert.equal((await send({})).status,422)
 assert.equal((await send(sample,'https://elsewhere.invalid')).status,403)
-assert.equal((await send(sample)).status,201)
+const shop='https://auraglobalindustries.com'
+const preflight=(origin,path='/api/inquiries')=>worker.fetch(new Request(base+path,{method:'OPTIONS',headers:{origin,'Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'content-type'}}),{DB})
+for(const host of [shop,'https://www.auraglobalindustries.com']){
+ const opt=await preflight(host)
+ assert.equal(opt.status,204)
+ assert.equal(opt.headers.get('access-control-allow-origin'),host)
+ assert.equal(opt.headers.get('access-control-allow-credentials'),null)
+}
+assert.equal((await preflight(shop+'.invalid')).status,403)
+assert.equal((await preflight(shop,'/inbox/')).headers.get('access-control-allow-origin'),null)
+const posted=await worker.fetch(new Request(base+'/api/inquiries',{method:'POST',headers:{origin:shop,'sec-fetch-site':'cross-site','content-type':'application/json'},body:JSON.stringify(sample)}),{DB})
+assert.equal(posted.status,201)
+assert.equal(posted.headers.get('access-control-allow-origin'),shop)
+assert.equal((await posted.json()).id,sample.id)
 assert.equal((await send(sample)).status,200)
 assert.equal((await send({...sample,message:'changed'})).status,409)
-assert.equal((await send({...sample,id:crypto.randomUUID(),category:'Custom leather project',quantity:'100 pcs'})).status,201)
+assert.equal((await send({...sample,id:crypto.randomUUID(),category:'Custom leather project',quantity:'100 pcs'},shop)).status,201)
 assert.equal(db.prepare('SELECT COUNT(*) AS n FROM inquiries').get().n,2)
 assert.equal((await get('/inbox/')).status,403)
 assert.equal((await get('/inbox/',{'oai-authenticated-user-email':'visitor@example.org','oai-authenticated-user-id':'visitor'})).status,403)

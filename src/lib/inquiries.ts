@@ -23,8 +23,12 @@ async function notify(data:Inquiry,reference:string,quote:boolean) {
 
 export async function submitInquiry(data:Inquiry,id:string,quote=false):Promise<Receipt>{
   let reference=''
-  if(import.meta.env?.VITE_STATIC_PAGES!=='true')try{
-    const response=await fetch('/api/inquiries',{
+  const endpoint=import.meta.env?.VITE_STATIC_PAGES==='true'
+    ? 'https://aura-global-industries-preview-ag26.auraglobal-i-0150.chatgpt.site/api/inquiries'
+    : '/api/inquiries'
+  try{
+    const response=await fetch(endpoint,{
+      credentials:'omit',redirect:'error',
       method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,id}),
       signal:AbortSignal.timeout(9000)
     })
