@@ -22,8 +22,12 @@ const option=(s,v)=>`<option ${v===s?'selected':''} value="${s}">${s[0].toUpperC
 const stamp=t=>new Date(t).toLocaleString('en-GB',{timeZone:'Asia/Karachi'})+' PKT'
 async function dashboard(req,env,url,identity){
   const db=env.DB,p=url.searchParams,id=p.get('id')
-  const view=body=>html(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aura | Private dashboard</title><style>${adminStyle}</style>
+  const view=body=>{
+    const response=html(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aura | Private dashboard</title><link rel="manifest" href="/admin/manifest.webmanifest"><link rel="apple-touch-icon" href="/admin/aura.png"><script defer src="/admin/alerts.js"></script><style>${adminStyle}</style>
   <header><a href="/">AURA GLOBAL INDUSTRIES</a><nav><a href="/admin/">Dashboard</a><a href="/inbox/">Inbox</a><a href="/partner/?history">Login history</a><form style="padding:0" method="post" action="/partner/?lock"><button>Lock dashboard</button></form></nav></header><main>${body}</main></html>`)
+    response.headers.set('content-security-policy',response.headers.get('content-security-policy')+"; script-src 'self'; worker-src 'self'; connect-src 'self'; manifest-src 'self'; img-src 'self'")
+    return response
+  }
   if(req.method==='POST'){
     if(!id||!validFormPost(req,url))return json({error:'Invalid request'},403)
     const form=new URLSearchParams(await req.text())
@@ -62,6 +66,7 @@ async function dashboard(req,env,url,identity){
   const link=n=>'?'+escape(new URLSearchParams({status:status||'',q,page:n}).toString())
   return view(`<small>DASHBOARD OWNER · ${escape(identity.email)}</small><h1>Inquiries & orders</h1>
   <section>${[['All inquiries','',stages],['New','new',['new']],['Active orders','orders',active],['Delivered','delivered',['delivered']]].map(([title,value,keys])=>`<a href="?status=${value}">${title}<b>${total(keys)}</b></a>`).join('')}</section>
+  ${alertPanel(env)}
   <form class="filters"><input name="q" aria-label="Search" placeholder="Search customer, reference or product" value="${escape(q)}"><select name="status" aria-label="Filter by status"><option value="">All statuses</option>${['orders',...stages].map(s=>option(s,status)).join('')}</select><button>Filter</button></form>
   ${rows.slice(0,20).map(r=>`<a class="row" href="?id=${encodeURIComponent(r.id)}"><div><small>${stamp(r.created_at)} · #${escape(r.id.slice(0,8))}</small><h2 dir="auto">${escape(r.name)}</h2>${escape(r.order_product||r.category)}</div><strong>${escape(r.status)} →</strong></a>`).join('')||'<p>No matching inquiries.</p>'}
   <nav>${page>1?`<a href="${link(page-1)}">← Previous</a>`:''}${rows.length>20?`<a href="${link(page+1)}">Next →</a>`:''}</nav>

@@ -21,3 +21,9 @@ To restore the template in EmailJS, set To Email to the fixed address `auragloba
 Run `node --import tsx scripts/test-mail.mjs` for offline checks. For a live test, use EmailJS Test It with the Gmail service, company email and a test reference. Check Email History and the receiving inbox. A 200 response confirms acceptance only.
 
 Customer quote acknowledgements are optional. Set the GitHub Actions variable `VITE_EMAILJS_QUOTE_REPLY_TEMPLATE` only after configuring a separate customer template, then rebuild. Leave it empty for owner alerts only. Never store secret tokens in VITE variables.
+
+## Mobile inquiry alerts
+
+The Pages storefront posts to the hosted Aura inbox. Notifications run on the inbox server after a new inquiry is saved. Log in on each trusted device and choose **Enable notifications**, allow the prompt, then choose **Send test alert**. On iPhone or iPad, add the dashboard to the Home Screen from Safari and open it there first. Alerts stay enabled after the dashboard locks. Choose **Turn off** before giving away a device.
+
+For independent HTTPS deployments, generate a P-256 VAPID key pair, store the private JWK JSON as the persistent server secret `AURA_PUSH_JWK` and keep it out of client builds and Git. The server derives the public key. The existing hosted inbox already has its own key. Run `node scripts/test-inquiries.mjs` after building to test failure handling with simulated push services.

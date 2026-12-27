@@ -63,6 +63,11 @@ async function receive(request,db,env,ctx){
     const previous=await db.prepare('SELECT * FROM inquiries WHERE id=?').bind(body.id).first()
     if(!previous||Object.keys(fields).some((k,i)=>previous[k]!==values[i]))return json({error:'Conflict'},409)
   }
+  if(result.meta.changes && env.AURA_PUSH_JWK){
+    const work=pushOwners(env).catch(()=>{})
+    if(ctx?.waitUntil)ctx.waitUntil(work)
+    else await work
+  }
   if(result.meta.changes && ready(env)){
     const task=notifyOwners(env,body.id).catch(()=>{})
     if(ctx?.waitUntil)ctx.waitUntil(task)
@@ -75,10 +80,23 @@ export default {
  async fetch(request,env,ctx){
   const url=new URL(request.url)
   try{
+    if(url.pathname==='/admin/push')return await pushSettings(request,env,url)
+    if(request.method==='GET'&&url.pathname.startsWith('/admin/')){
+      const asset=pushAssets(url.pathname)
+      if(asset)return asset
+    }
     if(url.pathname==='/api/inquiries')return await submitFromStorefront(request,env,url,ctx)
     if(/^\/(admin|inbox|partner)\/?$/.test(url.pathname)){
       const identity={}
       const gate=await partnerGate(request,env.DB,url,identity)
+      if(gate && gate.status===403 && request.method==='GET' && url.pathname==='/admin/' && url.searchParams.has('alerts')){
+        return html(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aura Inbox</title><style>${adminStyle}main{max-width:460px;margin:8vh auto}</style>
+        <main><small>AURA GLOBAL INDUSTRIES</small><h1>Dashboard locked</h1><form action="/partner/" method="post">
+        <label>Email<input type="email" name="email" autocomplete="username" required></label>
+        <label>Admin password<input type="password" name="password" autocomplete="current-password" required></label>
+        <label>Authenticator code<input name="code" inputmode="numeric" pattern="[0-9]{6}" required autocomplete="one-time-code"></label>
+        <button>Sign in</button></form></main></html>`)
+      }
       if(gate)return gate
       if(url.pathname.startsWith('/inbox'))return await inbox(request,env.DB,url)
       return await dashboard(request,env,url,identity)

@@ -79,6 +79,45 @@ for(const h of [auth,second]){
  assert.match(await (await unlock(h,'login')).text(),/Sign-in failed/)
 }
 assert.match(await (await get('/admin/',{...auth,cookie:'bogus'})).text(),/locked/)
+{
+ const pair=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify'])
+ const env={DB,AURA_PUSH_JWK:JSON.stringify(await crypto.subtle.exportKey('jwk',pair.privateKey))}
+ const endpoint='https://fcm.googleapis.com/fcm/send/mock'
+ const settings=(h,action,url=endpoint,origin=base)=>worker.fetch(new Request(base+'/admin/push',{method:'POST',headers:{...h,origin},body:new URLSearchParams({action,endpoint:url})}),env)
+ assert.equal((await settings({},'enable')).status,403)
+ assert.equal((await settings(auth,'enable',endpoint,'https://invalid.example')).status,403)
+ assert.equal((await settings(auth,'enable','https://example.org/invalid')).status,422)
+ assert.equal((await settings(auth,'enable')).status,200)
+ assert.equal((await settings(second,'enable',endpoint+'2')).status,200)
+ assert.equal((await (await settings(second,'status')).json()).enabled,false)
+ const dash=await worker.fetch(new Request(base+'/admin/',{headers:auth}),env)
+ assert.match(await dash.text(),/Enable notifications/)
+ assert.match(dash.headers.get('content-security-policy'),/worker-src 'self'/)
+ for(const path of ['sw.js','alerts.js'])new Function(await (await get('/admin/'+path)).text())
+ assert.match(await (await get('/admin/?alerts')).text(),/Dashboard locked/)
+ const original=globalThis.fetch
+ let calls=0
+ globalThis.fetch=async(url,opts)=>{
+   const [a,b,sig]=opts.headers.Authorization.slice(8).split(',')[0].split('.')
+   if(!await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},pair.publicKey,Buffer.from(sig,'base64url'),new TextEncoder().encode(a+'.'+b)))throw Error('Invalid signature')
+   assert.equal(JSON.parse(Buffer.from(b,'base64url')).aud,new URL(url).origin)
+   assert.equal(opts.body.byteLength,0)
+   calls++
+   if(url===endpoint)throw Error('Network down')
+   return new Response(null,{status:410})
+ }
+ const fresh={...sample,id:crypto.randomUUID()}
+ const submit=()=>worker.fetch(new Request(base+'/api/inquiries',{method:'POST',headers:{origin:shop,'content-type':'application/json'},body:JSON.stringify(fresh)}),env)
+ assert.equal((await submit()).status,201)
+ assert.equal(db.prepare('SELECT message FROM inquiries WHERE id=?').get(fresh.id).message,fresh.message)
+ assert.equal((await submit()).status,200)
+ assert.equal(calls,2)
+ assert.equal((await (await settings(second,'status',endpoint+'2')).json()).enabled,false)
+ assert.equal((await (await settings(auth,'disable')).json()).enabled,false)
+ assert.equal(db.prepare('SELECT COUNT(*) n FROM aura_push').get().n,0)
+ globalThis.fetch=original
+ console.log('Push checks passed for both owners, expired devices, duplicate submissions and storage during provider failure')
+}
 now+=30000
 for(let i=0;i<4;i++)await unlock(second,'login',true)
 assert.match(await (await unlock(second,'login')).text(),/Temporarily locked/)
