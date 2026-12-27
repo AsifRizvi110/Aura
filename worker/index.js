@@ -13,7 +13,7 @@ const html=body=>new Response(body,{headers:{...headers,'content-type':'text/htm
 
 async function inbox(request,db,url){
   const page=Math.max(1,Math.min(100000,parseInt(url.searchParams.get('page'),10)||1))
-  const {results}=await db.prepare('SELECT * FROM inquiries ORDER BY created_at DESC, id DESC LIMIT 26 OFFSET ?').bind((page-1)*25).all()
+  const {results}=await db.prepare('SELECT * FROM inquiries WHERE deleted_at IS NULL ORDER BY created_at DESC, id DESC LIMIT 26 OFFSET ?').bind((page-1)*25).all()
   const cards=results.slice(0,25).map(r=>{
     const id=r.id.slice(0,8).toUpperCase()
     const subject=encodeURIComponent('Aura Global Industries • '+id)
@@ -21,11 +21,11 @@ async function inbox(request,db,url){
     <h2 dir="auto">${escape(r.name)}</h2><b>${escape(r.category)}</b>
     <p>${escape([r.quantity,r.customization].filter(s=>s&&s!=='-').join(' · '))}</p>
     <div dir="auto">${escape(r.message)}</div><footer><span>${escape(r.phone)}</span>
-    <a href="mailto:${encodeURIComponent(r.email).replace('%40','@')}?subject=${subject}">Reply to ${escape(r.email)}</a></footer></article>`
+    <a href="mailto:${encodeURIComponent(r.email).replace('%40','@')}?subject=${subject}">Reply to ${escape(r.email)}</a><a href="/admin/?id=${encodeURIComponent(r.id)}">Manage message</a></footer></article>`
   }).join('')
   return html(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inquiries | Aura Global Industries</title>
   <style>*{box-sizing:border-box}body{margin:0 auto;max-width:840px;padding:48px 20px;background:#0b0b0b;color:#eee;font:16px/1.55 system-ui}a,b{color:#e3c068}header,footer,nav{display:flex;gap:15px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{letter-spacing:.12em;font-size:13px}article{padding:22px;border:1px solid #39352a;border-radius:16px;background:#151515;margin:20px 0;overflow-wrap:anywhere}small,span,p{color:#bbb}h2,p{margin:6px 0}div{white-space:pre-wrap;margin:18px 0}footer{border-top:1px solid #333;padding-top:14px}h1{line-height:1.1}</style>
-  <header><a href="/">AURA GLOBAL INDUSTRIES</a><a href="/admin/">Admin dashboard</a></header><h1>Customer inquiries</h1><nav><a href="/inbox/">Refresh inbox</a><a href="/contact/">Contact form</a></nav>
+  <header><a href="/">AURA GLOBAL INDUSTRIES</a><a href="/admin/">Admin dashboard</a></header><h1>Customer inquiries</h1><nav><a href="/inbox/">Refresh inbox</a><a href="/admin/?bin=1">Recycle Bin</a><a href="/contact/">Contact form</a></nav>
   ${cards||'<article>No inquiries yet. New messages, sample requests and quotes will appear here.</article>'}
   <nav>${page>1?'<a href="?page='+(page-1)+'">Newer</a>':''}${results.length>25?'<a href="?page='+(page+1)+'">Older</a>':''}</nav></html>`)
 }

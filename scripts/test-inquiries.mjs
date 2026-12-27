@@ -80,6 +80,48 @@ for(const h of [auth,second]){
 }
 assert.match(await (await get('/admin/',{...auth,cookie:'bogus'})).text(),/locked/)
 {
+ const ids=Array.from({length:20},()=>crypto.randomUUID())
+ for(const id of ids)assert.equal((await send({...sample,id,name:'Trash demo <script>',message:'Disposable example'})).status,201)
+ const selection=ids.map(id=>id+':0')
+ const act=(action,items,confirm='',permanent='',h=auth,origin=base)=>{
+   const body=new URLSearchParams({action,confirm,permanent})
+   items.forEach(item=>body.append('item',item))
+   return worker.fetch(new Request(base+'/admin/',{method:'POST',body,headers:{...h,origin}}),{DB})
+ }
+ const list=async(path,h=auth)=>(await get(path,h)).text()
+ const row=id=>db.prepare('SELECT * FROM inquiries WHERE id=?').get(id)
+ assert.match(await list('/admin/?id='+ids[0]),/Delete message/)
+ assert.equal((await act('trash',selection,'trash','',{})).status,403)
+ assert.equal((await act('trash',selection,'trash','',auth,'https://example.net')).status,403)
+ assert.equal((await act('trash',['invalid'])).status,422)
+ assert.match(await (await act('trash',[])).text(),/No messages selected/)
+ const review=await (await act('trash',selection)).text()
+ assert.match(review,/Move to Recycle Bin \(20\)/)
+ assert(!review.includes('<script>'))
+ assert.equal(row(ids[0]).deleted_at,null)
+ assert.equal((await act('trash',selection,'trash')).status,303)
+ assert(ids.every(id=>row(id).deleted_at))
+ assert(!(await list('/inbox/')).includes('Disposable example'))
+ assert(!(await list('/admin/?q=trash')).includes('Trash demo'))
+ assert.match(await list('/admin/?bin=1&q=trash',second),/Trash demo/)
+ assert.match(await list('/admin/?id='+ids[0]),/Restore/)
+ assert.equal((await act('restore',[ids[0]+':1'],'','',second)).status,303)
+ assert.match(await (await act('purge',ids.map(id=>id+':1'),'purge','yes')).text(),/Selection changed/)
+ assert(ids.every(id=>row(id)))
+ const rest=ids.slice(1).map(id=>id+':1')
+ assert.match(await (await act('purge',rest)).text(),/cannot be restored/)
+ assert.match(await (await act('purge',rest,'purge')).text(),/Confirmation required/)
+ assert.equal((await act('purge',rest,'purge','yes')).status,303)
+ assert(ids.slice(1).every(id=>!row(id)))
+ assert.equal(row(ids[0]).message,'Disposable example')
+ assert.match(await list('/inbox/'),/Disposable example/)
+ assert.equal((await act('trash',[ids[0]+':2'],'trash')).status,303)
+ assert.equal((await act('purge',[ids[0]+':3'],'purge','yes')).status,303)
+ assert(!row(ids[0]))
+ assert.equal(row(sample.id).message,sample.message)
+ console.log('Recycle Bin tests passed: shared access, invalid requests, stale selection, restore, single and bulk deletion')
+}
+{
  const pair=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify'])
  const env={DB,AURA_PUSH_JWK:JSON.stringify(await crypto.subtle.exportKey('jwk',pair.privateKey))}
  const endpoint='https://fcm.googleapis.com/fcm/send/mock'
