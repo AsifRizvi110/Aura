@@ -11,3 +11,13 @@ For a full installation deploy the Node server behind HTTPS with persistent priv
 ## Checks
 
 Run npm run lint, npm run test:seo, node scripts/test-inquiries.mjs and node --import tsx scripts/test-mail.mjs after building. The build generates page HTML, navigation metadata, robots.txt and the sitemap from scripts/seo.mjs. Publish dist/client only on static hosts.
+
+## Inquiry email
+
+Contact and quote forms use Gmail service `service_aw36x0r` and the **Aura Website Inquiries** template `template_dyz19fg`. EmailJS stores the active template. Publishing the site does not change it.
+
+To restore the template in EmailJS, set To Email to the fixed address `auraglobalindustries@gmail.com`, use the connected account as sender, leave CC and BCC empty and set Reply To to `{{customer_email}}`. Use the subject `Aura inquiry {{reference}} | {{category}} | {{quantity}}` and the [HTML recovery copy](email-templates/aura-inquiry.html). A blank reference means dashboard storage was unconfirmed.
+
+Run `node --import tsx scripts/test-mail.mjs` for offline checks. For a live test, use EmailJS Test It with the Gmail service, company email and a test reference. Check Email History and the receiving inbox. A 200 response confirms acceptance only.
+
+Customer quote acknowledgements are optional. Set the GitHub Actions variable `VITE_EMAILJS_QUOTE_REPLY_TEMPLATE` only after configuring a separate customer template, then rebuild. Leave it empty for owner alerts only. Never store secret tokens in VITE variables.

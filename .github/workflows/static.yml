@@ -23,9 +23,11 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: node --import tsx scripts/test-mail.mjs
       - run: npm run build
         env:
           VITE_STATIC_PAGES: 'true'
+          VITE_EMAILJS_QUOTE_REPLY_TEMPLATE: ${{ vars.VITE_EMAILJS_QUOTE_REPLY_TEMPLATE }}
       - run: npm run lint && npm run test:seo
       - uses: actions/upload-pages-artifact@v3
         with:
