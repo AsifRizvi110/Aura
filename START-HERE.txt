@@ -5,7 +5,7 @@ WINDOWS PAR WEBSITE KHOLNA
 1. Source ZIP ko Extract All karein. Node.js 24 install hona chahiye.
 2. Pehle npm ci aur npm run build chalayein. Phir START.cmd par double-click karein. Terminal khula rakhein.
 3. Browser mein http://localhost:3000 kholein. Band karne ke liye Ctrl+C dabayein.
-4. VS Code mein File > Open Folder se poora Aura-Complete-React folder kholein.
+4. VS Code mein File > Open Folder se poora Aura folder kholein.
    Sirf index.html kholne se dashboard ya forms nahi chalenge.
 
 LOCAL ADMIN
@@ -68,3 +68,8 @@ GOOGLE SEARCH / SEO
 Read SEO-GUIDE.md before publishing at a new domain. Change SITE_ORIGIN for
 a different domain, then rebuild. Scripts regenerate HTML and sitemap files.
 The local SEO test also checks shared public assets.
+
+INVOICES
+Dashboard mein Invoices kholein. Mark paid stamp lagata hai. Save invoice ya Update invoice se record save hota hai.
+Live website pehle se connected hai. Local copy ka database alag hai. Live Sheet ko dobara connect na karein.
+Nayi hosting par Google sync ke liye README.md parhein. worker/private folder apne paas rakhein, public upload na karein.

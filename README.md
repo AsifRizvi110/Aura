@@ -27,3 +27,19 @@ Customer quote acknowledgements are optional. Set the GitHub Actions variable `V
 The Pages storefront posts to the hosted Aura inbox. Notifications run on the inbox server after a new inquiry is saved. Log in on each trusted device and choose **Enable notifications**, allow the prompt, then choose **Send test alert**. On iPhone or iPad, add the dashboard to the Home Screen from Safari and open it there first. Alerts stay enabled after the dashboard locks. Choose **Turn off** before giving away a device.
 
 For independent HTTPS deployments, generate a P-256 VAPID key pair, store the private JWK JSON as the persistent server secret `AURA_PUSH_JWK` and keep it out of client builds and Git. The server derives the public key. The existing hosted inbox already has its own key. Run `node scripts/test-inquiries.mjs` after building to test failure handling with simulated push services.
+
+## Shared invoice dashboard
+
+Both signed-in owners use /admin/invoices/ on the Node server. Create an invoice from an inquiry or open Records to update it. Mark paid fills the balance and applies the small seal alongside the status when a seal is configured. Save or update to queue the PDF. Manual payment entry alone does not add the seal.
+
+Run npm ci and npm run build with Node 24. Use node server.mjs for the dashboard. See START-HERE.txt for partner enrollment. GitHub Pages serves the storefront only. Run node scripts/test-billing.mjs and node scripts/test-inquiries.mjs after a build.
+
+### Private files
+
+The public checkout works with a generic banner, no stamp and no Google connection. Copy worker/invoice.example.json to worker/private/invoice.json. Supply the four footer lines, Google spreadsheet ID (book), numeric tab ID (gid), Drive folder ID (folder) and the public HTTPS server origin without a trailing slash. Place the company stamp in worker/private/seal.webp using the supplied 899 by 1599 photo layout. The ink extraction is calibrated to that image. Optionally add worker/private/cover.webp as a 1942 by 809 banner. Rebuild after changes. Keep worker/private, dist/server and data out of public hosting and source control.
+
+### Connecting a new deployment
+
+Use a dedicated spreadsheet with a blank tab named Caps & Leather and a dedicated Drive folder. Use a trusted owner-only Apps Script project. In the dashboard open Google Sheets, generate the private setup script and paste it in the project. Run setupAura once within 20 minutes as the Google owner. Review the requested access to Sheets, Drive, the dashboard and background execution. The script initializes the blank sheet, stores its key in Google user properties and polls every minute. The dashboard endpoint must be reachable over HTTPS. For PDF revisions ensure Google Drive API access is enabled in the script project. Check the execution logs and dashboard after a test invoice.
+
+Do not pair a second instance to the live register or rerun setup on an already connected production site. This repository contains the setup template and no live pairing secrets, customer records or exported invoices.

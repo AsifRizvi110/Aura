@@ -1,0 +1,30 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Aura Global Industries · Invoice Studio</title><link rel="stylesheet" href="/billing/style.css"><script defer src="/billing/pdf.js"></script><script defer src="/billing/sheet.js"></script><script defer src="/billing/studio.js?v=seal4"></script></head>
+<body data-banner="BILLING_BANNER" data-seal="HAS_SEAL"><template id="invoiceFooter">
+INVOICE_FOOTER_ROWS
+</template><header><div class="bar"><div class="brand"><svg width="35" height="34" viewBox="0 0 36 34"><path fill="#ebc17a" d="M0 32 16 1h5L6 32zm11 0 7-14 3 6-4 8zm9-17 3-7 13 24h-7z"/></svg><span>AURA <i>Global</i></span></div>
+<nav><a href="/admin/">← Dashboard</a><button data-tab="editor" class="active"><b data-icon="file"></b>Invoice</button><button data-tab="records"><b data-icon="box"></b>Records</button><button data-tab="clients"><b data-icon="people"></b>Clients</button></nav>
+<div class="buttons"><button id="sheets"><b data-icon="grid"></b><span>Google Sheets</span></button><button id="lighting" title="Switch theme">Light</button><button id="settings" aria-label="Business settings" title="Business settings"><b data-icon="gear"></b></button></div></div></header>
+<main>
+<section id="editor">
+<div class="heading"><div><div class="eyebrow">CAPS &amp; LEATHER</div><h1 id="title">New invoice</h1></div><div class="buttons"><button id="reset"><b data-icon="plus"></b>New</button><button class="primary" id="save"><b data-icon="save"></b>Save invoice</button></div></div>
+<div class="workspace">
+<form id="form">
+<div class="card"><h2><b data-icon="file"></b>Invoice details</h2>
+<div class="fields"><label>Invoice number<input name="num" maxlength="38" required></label><label>Currency<select name="currency"></select></label><label>Issue date<input type="date" name="date" required></label><label>Due date<input type="date" name="due" required></label><label class="wide">Buyer PO / Reference<input name="po" maxlength="45"></label></div>
+<hr><h2><b data-icon="people"></b>Bill to <button type="button" class="link" id="choose">Choose client</button></h2>
+<div class="fields"><label class="wide">Client or company name<input name="client" placeholder="Enter client name" maxlength="100" required></label><label>Email<input type="email" name="email" maxlength="110" placeholder="client@example.com"></label><label>Phone<input name="phone" maxlength="45" placeholder="+92"></label><label class="wide">Address<input name="address" maxlength="170" placeholder="Street, city, country"></label></div></div>
+<div class="card"><h2><b data-icon="services"></b>Products <button class="link" type="button" id="catalog">Caps & leather</button></h2>
+<div id="lines"></div><button type="button" id="add"><b data-icon="plus"></b>Add product</button></div>
+<div class="card"><h2><b data-icon="pay"></b>Payment</h2>
+<div class="fields"><label>Discount (amount)<input name="discount" type="number" min="0" max="9999999999" step="0.01"></label><label>Tax on goods (%)<input name="tax" type="number" min="0" max="100" step="0.01"></label><label>Freight / shipping<input name="freight" type="number" min="0" max="999999999" step="0.01" required></label><label>Amount received<input name="paid" type="number" min="0" max="9999999999" step="0.01"></label><label>Payment method<select name="method"><option>Bank transfer</option><option>Cash</option><option>Card</option><option>PayPal</option><option>Payoneer</option><option>JazzCash</option><option>Easypaisa</option><option>Other</option></select></label>
+<label class="wide">Notes & payment instructions<textarea rows="3" name="notes" maxlength="600"></textarea></label></div>
+<div class="total"><div>Balance due<strong id="balance"></strong></div><button id="settle" type="button">Mark paid</button></div></div>
+</form>
+<aside><div class="tools"><h2><span class="live"></span>Live preview</h2><div class="buttons"><button id="print"><b data-icon="print"></b>Print</button><button id="pdf"><b data-icon="down"></b>PDF</button></div></div>
+<div id="pages"></div><div id="savestate"></div></aside></div>
+</section>
+<section id="directory" hidden><div class="heading"><div><div class="eyebrow">CAPS &amp; LEATHER</div><h1 id="directorytitle">Records</h1></div><button class="primary" id="create"><b data-icon="plus"></b>New invoice</button></div>
+<div id="stats"></div><div class="card"><div class="controls"><input id="search" placeholder="Search records" aria-label="Search"><select id="filter" aria-label="Payment status"><option>All statuses</option><option>Paid</option><option>Partial</option><option>Unpaid</option><option>Overdue</option></select><button id="refresh">Refresh</button><button id="backup">Export CSV</button></div><div id="results"></div></div></section>
+</main>
+<dialog><div class="heading"><h2 id="dlgTitle"></h2><button id="close" aria-label="Close">×</button></div><div id="dlg"></div></dialog><div id="toast" role="status" hidden></div>
+</body></html>

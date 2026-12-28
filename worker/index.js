@@ -80,6 +80,8 @@ export default {
  async fetch(request,env,ctx){
   const url=new URL(request.url)
   try{
+    if(url.pathname==="/api/agi-register")return await registerRequest(request,env.DB)
+    if(url.pathname.startsWith('/admin/invoices/'))return await billing(request,env,url,ctx)
     if(url.pathname==='/admin/push')return await pushSettings(request,env,url)
     if(request.method==='GET'&&url.pathname.startsWith('/admin/')){
       const asset=pushAssets(url.pathname)

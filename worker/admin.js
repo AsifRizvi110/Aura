@@ -68,7 +68,7 @@ async function dashboard(req,env,url,identity){
   const db=env.DB,p=url.searchParams,id=p.get('id')
   const view=body=>{
     const response=html(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aura | Private dashboard</title><link rel="manifest" href="/admin/manifest.webmanifest"><link rel="apple-touch-icon" href="/admin/aura.png"><script defer src="/admin/alerts.js"></script><style>${adminStyle}</style>
-  <header><a href="/">AURA GLOBAL INDUSTRIES</a><nav><a href="/admin/">Dashboard</a><a href="/inbox/">Inbox</a><a href="/admin/?bin=1">Recycle Bin</a><a href="/partner/?history">Login history</a><form style="padding:0" method="post" action="/partner/?lock"><button>Lock dashboard</button></form></nav></header><main>${body}</main></html>`)
+  <header><a href="/">AURA GLOBAL INDUSTRIES</a><nav><a href="/admin/invoices/">Invoices</a><a href="/admin/">Dashboard</a><a href="/inbox/">Inbox</a><a href="/admin/?bin=1">Recycle Bin</a><a href="/partner/?history">Login history</a><form style="padding:0" method="post" action="/partner/?lock"><button>Lock dashboard</button></form></nav></header><main>${body}</main></html>`)
     response.headers.set('content-security-policy',response.headers.get('content-security-policy')+"; script-src 'self'; worker-src 'self'; connect-src 'self'; manifest-src 'self'; img-src 'self'")
     return response
   }
@@ -98,7 +98,7 @@ async function dashboard(req,env,url,identity){
     <div class="split"><article><small>#${escape(id.slice(0,8))} · ${stamp(r.created_at)}</small>
     <h2>${escape(r.category)}</h2>${escape([r.quantity,r.customization].filter(x=>x!=='-').join(' · '))}
     <p dir="auto">${escape(r.message)}</p><hr>${escape(r.phone)}<br><a href="mailto:${encodeURIComponent(r.email)}">${escape(r.email)}</a>
-    <hr><small>WhatsApp alerts</small><p>${escape(r.alerts||'No send recorded')}</p>
+    <hr><a href="/admin/invoices/?from=${encodeURIComponent(r.id)}">Create invoice →</a><hr><small>WhatsApp alerts</small><p>${escape(r.alerts||'No send recorded')}</p>
     <form class="selection" action="/admin/" method="post"><input type="hidden" name="item" value="${pickInquiry(r)}"><button class="danger" name="action" value="trash">Delete message</button></form></article>
     <form method="post" action="?id=${encodeURIComponent(id)}"><h2>Manage order</h2>${p.has('saved')?'<strong>Changes saved</strong>':''}
     <input type="hidden" name="revision" value="${r.revision}"><label>Status<select name="status">${stages.map(s=>option(s,r.status)).join('')}</select></label>

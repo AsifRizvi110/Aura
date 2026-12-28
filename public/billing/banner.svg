@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1588" height="662" viewBox="0 0 794 331">
+ <rect width="794" height="331" fill="#0c192b"/>
+ <path d="M0 4H794M0 327H794" stroke="#d8b778" stroke-width="8"/>
+ <g font-family="serif" fill="#e7c475" text-anchor="middle">
+ <text x="397" y="148" font-size="90" letter-spacing="12">AURA</text>
+ <text x="397" y="194" font-size="26" letter-spacing="6" fill="white">GLOBAL INDUSTRIES</text>
+ <path d="M270 222H524" stroke="#d8b778"/>
+ <text x="397" y="256" font-family="sans-serif" font-size="14" letter-spacing="4">CAPS &amp; LEATHER</text></g>
+</svg>

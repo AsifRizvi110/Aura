@@ -52,8 +52,9 @@ createServer(async(req,res)=>{
  try{
   if(!['GET','HEAD','POST'].includes(req.method)||!req.url.startsWith('/')){res.writeHead(405);return res.end()}
   const chunks=[]
+  const limit=new URL(req.url,base).pathname==='/admin/invoices/save'?2000000:65536
   let size=0
-  for await(const c of req){size+=c.length;if(size>65536){res.writeHead(413);return res.end()}chunks.push(c)}
+  for await(const c of req){size+=c.length;if(size>limit){res.writeHead(413);return res.end()}chunks.push(c)}
   const input=new Request(base+req.url,{method:req.method,headers:req.headers,body:req.method==='POST'?Buffer.concat(chunks):undefined})
   const result=await worker.fetch(input,{...process.env,DB,ASSETS},{waitUntil(task){task.catch(()=>{})}})
   res.writeHead(result.status,{'X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY',...Object.fromEntries(result.headers)})
